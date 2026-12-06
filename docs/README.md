@@ -42,11 +42,10 @@ Based on the pinned scrollbar version (2026-07-12).
         - `VisualLoadoutExtractData.ROOT_ATTACH_NAME` correctly gives "right" for the right-hand gun, but the fallback always happened, so this was never called
         - Thus, both particles would get stuck on the left-hand gun only
         - Removing the fallback allows the particles to attach correctly
-- Bandaid fix for doubled range damage in Psykhanium (**patches/action_shoot.lua**)
-    - In the shooting hook, it gets hit results by calling `hit_scan_process_hits`, which calls a chain of attack functions that wind up with one that actually processing damage. In normal matches, this is fine due to server validation. In solo instances, this causes ranged shooting to apply twice.
-    - Just changing `is_server` to false the parameters is not enough
-    - Hit results is used to find out which enemies should be gibbed with weapon types elsewhere, so I kept this whole system intact
-    - The change is to take the damage done, then halve its value if `is_server` is true. That way, it gets doubled and becomes the original damage.
+- Fix for doubled range damage in Psykhanium (**patches/action_shoot.lua**) -- Thanks Geoff from Accounting!
+    - In the shooting hook, it gets hit results by calling `hit_scan_process_hits`, which calls a chain of attack functions that wind up with one that actually processing damage. In normal matches, this is fine due to server validation. In solo instances, this causes ranged shooting to apply twice. Just changing `is_server` to false the parameters is not enough.
+    - Hit results is used to find out which enemies should be gibbed with weapon types elsewhere.
+    - Geoff found that instead of calling the actual attack functions, this could be found by hooking into `AttackReportManager.add_attack_result`, without affecting damage done. Code was refactored following this discovery.
 - Refactored randomization mod options to avoid hooking functions that do nothing without -- Thanks Geoff from Accounting!
     - Disables some hooks in the following patches if player randomization is disabled: 
         - `PlayerHuskVisualLoadoutExtension`
