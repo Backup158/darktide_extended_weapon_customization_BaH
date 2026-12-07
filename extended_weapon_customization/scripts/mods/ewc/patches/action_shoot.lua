@@ -257,7 +257,7 @@ local update_sound_hook = function(func, self, fire_config, ...)
 
             if self.fake_looping_shoot_sfx_alias then
 
-                local action_component = self._action_component
+                local action_shoot_component = self._action_shoot_component
                 local fx_extension = self._fx_extension
                 local action_settings = self._action_settings
                 local muzzle_fx_source_name = self:_muzzle_fx_source()
@@ -281,11 +281,11 @@ local update_sound_hook = function(func, self, fire_config, ...)
                     has_ammo = self:_has_ammo(fire_config)
                 end
 
-                local fire_state = action_component.fire_state
+                local fire_state = action_shoot_component.fire_state
                 local is_looping_shoot_sfx_playing = self._run_looping_sound
                 local automatic_fire = is_looping_shoot_sfx_playing and (fire_state == "waiting_to_shoot" or fire_state == "shooting" or fire_state == "prepare_shooting" or fire_state == "prepare_simultaneous_shot")
                 local shooting = fire_state == "start_shooting" or fire_state == "shooting" or automatic_fire
-                local num_shots_fired = action_component.num_shots_fired
+                local num_shots_fired = action_shoot_component.num_shots_fired
                 local started_shooting = shooting and has_ammo
 
                 if started_shooting then
