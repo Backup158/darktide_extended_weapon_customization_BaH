@@ -12,6 +12,7 @@ Changes are listed for each mod. Changes are listed with the top being "most imp
 
 Bracket tags at the start indicate relevant game update.
 - [DotD] - Depths of the Damned - 1.13.0 - 2026-09-29
+- [SN] - Sisters Novitiates - 1.14.0 - 2026-12-07
 ## Extended Weapon Customization
 Based on the pinned scrollbar version (2026-07-12).
 
@@ -53,6 +54,8 @@ Based on the pinned scrollbar version (2026-07-12).
         - `MissionIntroView`
         - `LobbyView`
     - Reenables those hooks if randomization is enabled mid-game, piggybacking off `mod._on_setting_changed` in **ewc.lua**
+- [SN] Fixed crash from aiming a meltagun because of the update (**patches/alternate_fire.lua**) -- Thanks Geoff from Accounting!
+    - Removed unused code
 - Defaulted randomization mod options to off due to the issues related to it (**ewc_data.lua**)
     - Namely, crashing upon hovering seemingly random parts
     - This change can be reverted if the root causes are solved
