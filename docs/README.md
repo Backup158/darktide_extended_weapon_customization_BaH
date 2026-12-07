@@ -48,6 +48,8 @@ Based on the pinned scrollbar version (2026-07-12).
     - Hit results is used to find out which enemies should be gibbed with weapon types elsewhere.
     - Geoff found that instead of calling the actual attack functions, this could be found by hooking into `AttackReportManager.add_attack_result`, without affecting damage done. Code was refactored following this discovery.
     - [SN] Also prevented a crash from this update from occuring.
+- [SN] Update files for variable renames -- Thanks Geoff from Accounting!
+    - **patches/action_shoot.lua**: in `update_sound_hook`
 - Refactored randomization mod options to avoid hooking functions that do nothing without -- Thanks Geoff from Accounting!
     - Disables some hooks in the following patches if player randomization is disabled: 
         - `PlayerHuskVisualLoadoutExtension`
