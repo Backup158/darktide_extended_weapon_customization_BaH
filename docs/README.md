@@ -47,6 +47,7 @@ Based on the pinned scrollbar version (2026-07-12).
     - In the shooting hook, it gets hit results by calling `hit_scan_process_hits`, which calls a chain of attack functions that wind up with one that actually processing damage. In normal matches, this is fine due to server validation. In solo instances, this causes ranged shooting to apply twice. Just changing `is_server` to false the parameters is not enough.
     - Hit results is used to find out which enemies should be gibbed with weapon types elsewhere.
     - Geoff found that instead of calling the actual attack functions, this could be found by hooking into `AttackReportManager.add_attack_result`, without affecting damage done. Code was refactored following this discovery.
+    - [SN] Also prevented a crash from this update from occuring.
 - Refactored randomization mod options to avoid hooking functions that do nothing without -- Thanks Geoff from Accounting!
     - Disables some hooks in the following patches if player randomization is disabled: 
         - `PlayerHuskVisualLoadoutExtension`
