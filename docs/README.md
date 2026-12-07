@@ -183,7 +183,7 @@ Based on Nexus version (10 July 2026).
         - **utilities/sounds.lua**
 - Add **info.json** metadata file
     - This was introduced by DMF 26.08.19
-    - I set the version to `<current>_dotd_<n>`. Feel free to change
+    - I set the version to `<current>_discord_<n>`. Feel free to change
 
 # To-do
 ## Extended Weapon Customization
