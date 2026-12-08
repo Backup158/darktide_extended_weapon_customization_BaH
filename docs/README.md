@@ -113,6 +113,7 @@ Based on the pinned scrollbar version (2026-07-12).
         - Stock: `_item_ranged.."/stocks/lasgun_rifle_elysian_stock_05"` also in **attachments/stock_lasgun.lua**
         - Receiver: `_item_ranged.."/recievers/lasgun_rifle_elysian_receiver_09"`
         - Muzzle: `_item_ranged.."/muzzles/lasgun_rifle_elysian_muzzle_05"` in **attachments/muzzle_lasgun_recon.lua**
+    - I got lazy and there's way too many to keep track of. I think you get the idea at this point.
 - Add load order rules to metadata and **extended_weapon_customization.mod**
     - We found that loading `transonic_weapon_colors` before EWC or the MasterItems patch would cause crashes or break functionality
 - Add **info.json** metadata file
@@ -151,7 +152,8 @@ Based on the Nexus version (1.04 - 2026-07-10)
     - **attachments/stock_lasgun.lua**
         - Infantry Lasgun Stocks: [6, 7, 8]
         - Recon Lasgun Stocks; [5]
-    - - The attachments from [PR #4](https://github.com/Backup158/darktide_extended_weapon_customization_BaH/pull/4) were also added.
+    - The attachments from [PR #4](https://github.com/Backup158/darktide_extended_weapon_customization_BaH/pull/4) were also added.
+    - I got lazy and there's way too many to keep track of. I think you get the idea at this point.
 - Add **info.json** metadata file
     - This was introduced by DMF 26.08.19
     - I set the version to `<current>_dotd_<n>`. Feel free to change
