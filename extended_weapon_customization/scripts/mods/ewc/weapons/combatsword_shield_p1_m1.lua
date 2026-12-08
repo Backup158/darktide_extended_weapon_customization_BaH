@@ -34,12 +34,12 @@ return {
         trinket_hook = trinket_hooks,
         right = {
             combatsword_p4_m1 = {
-                replacement_path = _item_ranged.."/combatsword_p4_m1",
+                replacement_path = _item_melee.."/combatsword_p4_m1",
                 icon_render_unit_rotation_offset = {90, -30, 0},
                 icon_render_camera_position_offset = {.025, -1, .2},
             },
             combatsword_p4_m2 = {
-                replacement_path = _item_ranged.."/combatsword_p4_m2",
+                replacement_path = _item_melee.."/combatsword_p4_m2",
                 icon_render_unit_rotation_offset = {90, -30, 0},
                 icon_render_camera_position_offset = {.025, -1, .2},
             },
