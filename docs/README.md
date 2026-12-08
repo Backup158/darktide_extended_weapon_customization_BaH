@@ -66,14 +66,9 @@ Based on the pinned scrollbar version (2026-07-12).
     - Namely, crashing upon hovering seemingly random parts
     - This change can be reverted if the root causes are solved
 - [DotD] Add support for new weapons and marks -- Thanks to Geoff from Accounting!
-    - `shotgun_p3_m1`
-    - `ogryn_hammer_2h_p1_m1`
-    - `ogryn_thumper_p1_m3`
-    - `ogryn_powermaul_slabshield_p1_m2`
-    - `powermaul_2h_p1_m2`
-    - `shotgun_p2_m3`
+    - `shotgun_p3_m1`, Huntsman Shotgun; `ogryn_hammer_2h_p1_m1`, Cruncher
+    - `ogryn_thumper_p1_m3`, Thugshot; `ogryn_powermaul_slabshield_p1_m2`; `powermaul_2h_p1_m2`; `shotgun_p2_m3`
     - table_clones added to **utilities/attachments.lua**
-    - New weapon files created for `shotgun_p3_m1` (Huntsman Shotgun) and `ogryn_hammer_2h_p1_m1` (Cruncher)
 - [SN] Add support for new weapons -- Thanks to Geoff from Accounting!
     - `chainsword_2h_p2_m1`, Penitent Chainsword; `combatsword_p4_m1.lua`, Novitiate Blade; `combatsword_shield_p1_m1.lua`, Novitiate Blade and Shield; `crossbow_p1_m1.lua`, Stakethrower; `flamer_pistol_p1_m1.lua`, Hand Flamer; `maul_2h_p1_m1.lua`, Mace of the Righteous; `meltagun_p1_m1.lua`, Melta Gun
 - Add new attachments. For brevity, some of these will just be the key name.
