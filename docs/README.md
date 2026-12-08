@@ -59,6 +59,9 @@ Based on the pinned scrollbar version (2026-07-12).
     - Reenables those hooks if randomization is enabled mid-game, piggybacking off `mod._on_setting_changed` in **ewc.lua**
 - [SN] Fixed crash from aiming a meltagun because of the update (**patches/alternate_fire.lua**) -- Thanks Geoff from Accounting!
     - Removed unused code
+- More robust input validation for fix requirements (**utilities/plugins.lua**)
+    - As-is, having malformed `requirements` for fixes would cause a backend error on launch, without indication of what went wrong
+    - This checks for basic errors and logs hints for plugin authors
 - Defaulted randomization mod options to off due to the issues related to it (**ewc_data.lua**)
     - Namely, crashing upon hovering seemingly random parts
     - This change can be reverted if the root causes are solved
@@ -71,9 +74,8 @@ Based on the pinned scrollbar version (2026-07-12).
     - `shotgun_p2_m3`
     - table_clones added to **utilities/attachments.lua**
     - New weapon files created for `shotgun_p3_m1` (Huntsman Shotgun) and `ogryn_hammer_2h_p1_m1` (Cruncher)
-- More robust input validation for fix requirements (**utilities/plugins.lua**)
-    - As-is, having malformed `requirements` for fixes would cause a backend error on launch, without indication of what went wrong
-    - This checks for basic errors and logs hints for plugin authors
+- [SN] Add support for new weapons -- Thanks to Geoff from Accounting!
+    - `chainsword_2h_p2_m1`, Penitent Chainsword; `combatsword_p4_m1.lua`, Novitiate Blade; `combatsword_shield_p1_m1.lua`, Novitiate Blade and Shield; `crossbow_p1_m1.lua`, Stakethrower; `flamer_pistol_p1_m1.lua`, Hand Flamer; `maul_2h_p1_m1.lua`, Mace of the Righteous; `meltagun_p1_m1.lua`, Melta Gun
 - Add new attachments. For brevity, some of these will just be the key name.
     - Thanks to Broccodile, these were all added to EWC: [PR #4](https://github.com/Backup158/darktide_extended_weapon_customization_BaH/pull/4)
         - I've copied these to the generic options when appropriate
