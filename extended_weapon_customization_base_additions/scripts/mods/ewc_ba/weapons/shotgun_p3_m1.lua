@@ -43,11 +43,11 @@ local _item_ranged = _item.."/ranged"
 local _item_empty_trinket = _item.."/trinkets/unused_trinket"
 
 local short_barrels = "shotgun_rifle_barrel_01|shotgun_rifle_barrel_05|shotgun_rifle_barrel_06|shotgun_rifle_barrel_07|shotgun_rifle_barrel_08|shotgun_rifle_barrel_09|shotgun_rifle_barrel_10|shotgun_rifle_barrel_ml01"
-local pump_action_barrels = "shotgun_pump_action_barrel_01|shotgun_pump_action_barrel_03|shotgun_pump_action_barrel_ml01"
+local pump_action_barrels = "shotgun_pump_action_barrel_01|shotgun_pump_action_barrel_03|shotgun_pump_action_barrel_04|shotgun_pump_action_barrel_ml01"
 local long_barrels = "shotgun_rifle_barrel_04"
 
-local shotgun_receivers = "shotgun_rifle_receiver_01|shotgun_rifle_receiver_02|shotgun_rifle_receiver_ml01"
-local shotgun_rails = "shotgun_pump_action_sight_01|shotgun_rifle_sight_01|shotgun_rifle_sight_04"
+local shotgun_receivers = "shotgun_rifle_receiver_01|shotgun_rifle_receiver_02|shotgun_rifle_receiver_03|shotgun_rifle_receiver_04|shotgun_rifle_receiver_05|shotgun_rifle_receiver_ml01"
+local shotgun_rails = "shotgun_pump_action_sight_01|shotgun_pump_action_sight_03|shotgun_rifle_sight_01|shotgun_rifle_sight_04"
 
 local reflex_sights = "reflex_sight_01|reflex_sight_02|reflex_sight_03"
 local scopes = "scope_01"
@@ -168,7 +168,7 @@ local fixes = {
                     has = shotgun_receivers
                 },
                 sight = {
-                    missing = "shotgun_rifle_sight_04",
+                    missing = "shotgun_rifle_sight_04|shotgun_rifle_sight_05|shotgun_rifle_sight_06",
                 },
                 sight_2 = {
                     missing = scopes,
@@ -210,7 +210,7 @@ local fixes = {
                     has = shotgun_receivers
                 },
                 sight = {
-                    missing = "shotgun_pump_action_sight_01",
+                    missing = "shotgun_pump_action_sight_01|shotgun_pump_action_sight_03",
                 },
                 sight_2 = {
                     missing = scopes,

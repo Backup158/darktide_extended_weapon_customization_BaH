@@ -46,6 +46,11 @@ return {
                 icon_render_unit_rotation_offset = {90, -20, 90 - 30},
                 icon_render_camera_position_offset = {-.175, -2, 0},
             },
+            autogun_rifle_barrel_killshot_07 = {
+                replacement_path = _item_ranged.."/barrels/autogun_rifle_barrel_killshot_07",
+                icon_render_unit_rotation_offset = {90, -20, 90 - 30},
+                icon_render_camera_position_offset = {-.175, -2, 0},
+            },
             autogun_rifle_barrel_killshot_ml01 = {
                 replacement_path = _item_ranged.."/barrels/autogun_rifle_barrel_killshot_ml01",
                 icon_render_unit_rotation_offset = {90, -20, 90 - 30},
@@ -75,6 +80,11 @@ return {
             },
             autogun_rifle_killshot_muzzle_06 = {
                 replacement_path = _item_ranged.."/muzzles/autogun_rifle_killshot_muzzle_06",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {-.15, -1, .15},
+            },
+            autogun_rifle_killshot_muzzle_07 = {
+                replacement_path = _item_ranged.."/muzzles/autogun_rifle_killshot_muzzle_07",
                 icon_render_unit_rotation_offset = {90, 0, 30},
                 icon_render_camera_position_offset = {-.15, -1, .15},
             },
@@ -122,6 +132,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 0, 45},
                 icon_render_camera_position_offset = {-.175, -2, .25},
             },
+            autogun_rifle_killshot_receiver_05 = {
+                replacement_path = _item_ranged.."/recievers/autogun_rifle_killshot_receiver_05",
+                icon_render_unit_rotation_offset = {90, 0, 45},
+                icon_render_camera_position_offset = {-.175, -2, .25},
+            },
             autogun_rifle_killshot_receiver_ml01 = {
                 replacement_path = _item_ranged.."/recievers/autogun_rifle_killshot_receiver_ml01",
                 icon_render_unit_rotation_offset = {90, 0, 45},
@@ -131,6 +146,11 @@ return {
         sight = {
             autogun_rifle_killshot_sight_01 = {
                 replacement_path = _item_ranged.."/sights/autogun_rifle_killshot_sight_01",
+                icon_render_unit_rotation_offset = {90, 0, -95},
+                icon_render_camera_position_offset = {.035, -.1, .175},
+            },
+            autogun_rifle_killshot_sight_02 = {
+                replacement_path = _item_ranged.."/sights/autogun_rifle_killshot_sight_02",
                 icon_render_unit_rotation_offset = {90, 0, -95},
                 icon_render_camera_position_offset = {.035, -.1, .175},
             },
@@ -146,6 +166,11 @@ return {
                 icon_render_unit_rotation_offset = {90, -10, 30},
                 icon_render_camera_position_offset = {.1, -1.5, .2},
             },
+            autogun_rifle_killshot_stock_04 = {
+                replacement_path = _item_ranged.."/stocks/autogun_rifle_killshot_stock_04",
+                icon_render_unit_rotation_offset = {90, -10, 30},
+                icon_render_camera_position_offset = {.1, -1.5, .2},
+            },
             autogun_rifle_killshot_stock_ml01 = {
                 replacement_path = _item_ranged.."/stocks/autogun_rifle_killshot_stock_ml01",
                 icon_render_unit_rotation_offset = {90, -10, 30},
@@ -155,6 +180,11 @@ return {
         grip = {
             autogun_rifle_grip_killshot_01 = {
                 replacement_path = _item_ranged.."/grips/autogun_rifle_grip_killshot_01",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {.075, -1, .05},
+            },
+            autogun_rifle_grip_killshot_02 = {
+                replacement_path = _item_ranged.."/grips/autogun_rifle_grip_killshot_02",
                 icon_render_unit_rotation_offset = {90, 0, 30},
                 icon_render_camera_position_offset = {.075, -1, .05},
             },

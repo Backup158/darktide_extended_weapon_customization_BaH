@@ -53,6 +53,11 @@ return {
             icon_render_unit_rotation_offset = {90, 0, 30},
             icon_render_camera_position_offset = {.075, -1, .05},
         },
+        lasgun_rifle_grip_08 = {
+            replacement_path = _item_ranged.."/grips/lasgun_rifle_grip_08",
+            icon_render_unit_rotation_offset = {90, 0, 30},
+            icon_render_camera_position_offset = {.075, -1, .05},
+        },
     --#endregion
     --#region Recon
         lasgun_rifle_elysian_grip_02 = {
@@ -62,6 +67,11 @@ return {
         },
         lasgun_rifle_elysian_grip_03 = {
             replacement_path = _item_ranged.."/grips/lasgun_rifle_elysian_grip_03",
+            icon_render_unit_rotation_offset = {90, 0, 30},
+            icon_render_camera_position_offset = {.075, -1, .05},
+        },
+        lasgun_rifle_elysian_grip_04 = {
+            replacement_path = _item_ranged.."/grips/lasgun_rifle_elysian_grip_04",
             icon_render_unit_rotation_offset = {90, 0, 30},
             icon_render_camera_position_offset = {.075, -1, .05},
         },

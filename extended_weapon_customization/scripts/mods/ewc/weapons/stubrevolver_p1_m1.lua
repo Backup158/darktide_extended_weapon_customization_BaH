@@ -85,6 +85,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 0, 30},
                 icon_render_camera_position_offset = {-.185, -1.6, .15},
             },
+            stubgun_pistol_barrel_07 = {
+                replacement_path = _item_ranged.."/barrels/stubgun_pistol_barrel_07",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {-.185, -1.6, .15},
+            },
             stubgun_pistol_barrel_ml01 = {
                 replacement_path = _item_ranged.."/barrels/stubgun_pistol_barrel_ml01",
                 icon_render_unit_rotation_offset = {90, 0, 30},

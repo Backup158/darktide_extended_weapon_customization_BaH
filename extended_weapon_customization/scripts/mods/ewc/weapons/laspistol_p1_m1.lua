@@ -69,6 +69,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 0, 30},
                 icon_render_camera_position_offset = {.075, -1, .05},
             },
+            lasgun_pistol_grip_06 = {
+                replacement_path = _item_ranged.."/grips/lasgun_pistol_grip_06",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {.075, -1, .05},
+            },
             lasgun_pistol_grip_ml01 = {
                 replacement_path = _item_ranged.."/grips/lasgun_pistol_grip_ml01",
                 icon_render_unit_rotation_offset = {90, 0, 30},
@@ -98,6 +103,11 @@ return {
             },
             lasgun_pistol_stock_05 = {
                 replacement_path = _item_ranged.."/stocks/lasgun_pistol_stock_05",
+                icon_render_unit_rotation_offset = {90, -10, -60},
+                icon_render_camera_position_offset = {.035, .1, .15},
+            },
+            lasgun_pistol_stock_06 = {
+                replacement_path = _item_ranged.."/stocks/lasgun_pistol_stock_06",
                 icon_render_unit_rotation_offset = {90, -10, -60},
                 icon_render_camera_position_offset = {.035, .1, .15},
             },
@@ -154,6 +164,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 0, 45},
                 icon_render_camera_position_offset = {-.15, -1.75, .25},
             },
+            lasgun_pistol_receiver_10 = {
+                replacement_path = _item_ranged.."/recievers/lasgun_pistol_receiver_10",
+                icon_render_unit_rotation_offset = {90, 0, 45},
+                icon_render_camera_position_offset = {-.15, -1.75, .25},
+            },
             lasgun_pistol_receiver_ml01 = {
                 replacement_path = _item_ranged.."/recievers/lasgun_pistol_receiver_ml01",
                 icon_render_unit_rotation_offset = {90, 0, 45},
@@ -190,6 +205,16 @@ return {
             },
             lasgun_pistol_magazine_06 = {
                 replacement_path = _item_ranged.."/magazines/lasgun_pistol_magazine_06",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {-.1, -1.5, -.05},
+            },
+            lasgun_pistol_magazine_07 = {
+                replacement_path = _item_ranged.."/magazines/lasgun_pistol_magazine_07",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {-.1, -1.5, -.05},
+            },
+            lasgun_pistol_magazine_08 = {
+                replacement_path = _item_ranged.."/magazines/lasgun_pistol_magazine_08",
                 icon_render_unit_rotation_offset = {90, 0, 30},
                 icon_render_camera_position_offset = {-.1, -1.5, -.05},
             },

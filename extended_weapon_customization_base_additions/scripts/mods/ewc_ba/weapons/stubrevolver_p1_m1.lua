@@ -219,7 +219,7 @@ local fixes = {
         {attachment_slot = "muzzle",
             requirements = {
                 barrel = {
-                    has = "stubgun_pistol_barrel_05",
+                    has = "stubgun_pistol_barrel_05|stubgun_pistol_barrel_07",
                 },
             },
             fix = {

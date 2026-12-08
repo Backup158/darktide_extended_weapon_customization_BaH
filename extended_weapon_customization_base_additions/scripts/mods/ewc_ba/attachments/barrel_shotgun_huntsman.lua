@@ -29,10 +29,16 @@ return {
         icon_render_camera_position_offset = {-.25, -2.5, 0},
         selection_index = 2,
     },
+    shotgun_pump_action_barrel_04 = {
+        replacement_path = _item_ranged.."/barrels/shotgun_pump_action_barrel_04",
+        icon_render_unit_rotation_offset = {90, -20, 90 - 30},
+        icon_render_camera_position_offset = {-.25, -2.5, 0},
+        selection_index = 3,
+    },
     shotgun_pump_action_barrel_ml01 = {
         replacement_path = _item_ranged.."/barrels/shotgun_pump_action_barrel_ml01",
         icon_render_unit_rotation_offset = {90, -20, 90 - 30},
         icon_render_camera_position_offset = {-.25, -2.5, 0},
-        selection_index = 3,
+        selection_index = 4,
     },
 }

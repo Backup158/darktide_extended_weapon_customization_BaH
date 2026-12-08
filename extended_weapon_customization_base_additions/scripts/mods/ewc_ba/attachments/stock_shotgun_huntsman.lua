@@ -29,10 +29,16 @@ return {
         icon_render_camera_position_offset = {.15, -2, .2},
         selection_index = 2,
     },
+    shotgun_pump_action_stock_04 = {
+        replacement_path = _item_ranged.."/stocks/shotgun_pump_action_stock_04",
+        icon_render_unit_rotation_offset = {90, -10, 30},
+        icon_render_camera_position_offset = {.15, -2, .2},
+        selection_index = 3,
+    },
     shotgun_pump_action_stock_ml01 = {
         replacement_path = _item_ranged.."/stocks/shotgun_pump_action_stock_ml01",
         icon_render_unit_rotation_offset = {90, -10, 30},
         icon_render_camera_position_offset = {.15, -2, .2},
-        selection_index = 3,
+        selection_index = 4,
     },
 }

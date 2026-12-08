@@ -64,6 +64,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 20, 90 - 30},
                 icon_render_camera_position_offset = {-.45, -7, .2},
             },
+            stubgun_heavy_ogryn_barrel_07 = {
+                replacement_path = _item_ranged.."/barrels/stubgun_heavy_ogryn_barrel_07",
+                icon_render_unit_rotation_offset = {90, 20, 90 - 30},
+                icon_render_camera_position_offset = {-.45, -7, .2},
+            },
             stubgun_heavy_ogryn_barrel_ml01 = {
                 replacement_path = _item_ranged.."/barrels/stubgun_heavy_ogryn_barrel_ml01",
                 icon_render_unit_rotation_offset = {90, 20, 90 - 30},
@@ -98,6 +103,11 @@ return {
             },
             stubgun_heavy_ogryn_receiver_06 = {
                 replacement_path = _item_ranged.."/recievers/stubgun_heavy_ogryn_receiver_06",
+                icon_render_unit_rotation_offset = {90, -20, 90 - 30},
+                icon_render_camera_position_offset = {-.2, -12, 0},
+            },
+            stubgun_heavy_ogryn_receiver_07 = {
+                replacement_path = _item_ranged.."/recievers/stubgun_heavy_ogryn_receiver_07",
                 icon_render_unit_rotation_offset = {90, -20, 90 - 30},
                 icon_render_camera_position_offset = {-.2, -12, 0},
             },
@@ -138,6 +148,11 @@ return {
                 icon_render_unit_rotation_offset = {90, -30, 0},
                 icon_render_camera_position_offset = {-.6, -7.5, .25},
             },
+            stubgun_heavy_ogryn_magazine_07 = {
+                replacement_path = _item_ranged.."/magazines/stubgun_heavy_ogryn_magazine_07",
+                icon_render_unit_rotation_offset = {90, -30, 0},
+                icon_render_camera_position_offset = {-.6, -7.5, .25},
+            },
             stubgun_heavy_ogryn_magazine_ml01 = {
                 replacement_path = _item_ranged.."/magazines/stubgun_heavy_ogryn_magazine_ml01",
                 icon_render_unit_rotation_offset = {90, -30, 0},
@@ -157,6 +172,11 @@ return {
             },
             stubgun_heavy_ogryn_grip_03 = {
                 replacement_path = _item_ranged.."/grips/stubgun_heavy_ogryn_grip_03",
+                icon_render_unit_rotation_offset = {90, -30, 0},
+                icon_render_camera_position_offset = {.2, -5.5, .25},
+            },
+            stubgun_heavy_ogryn_grip_04 = {
+                replacement_path = _item_ranged.."/grips/stubgun_heavy_ogryn_grip_04",
                 icon_render_unit_rotation_offset = {90, -30, 0},
                 icon_render_camera_position_offset = {.2, -5.5, .25},
             },

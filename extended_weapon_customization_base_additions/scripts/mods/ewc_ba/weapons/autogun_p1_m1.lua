@@ -463,7 +463,7 @@ local fixes = {
                     has = infantry_receivers,
                 },
                 sight = {
-                    has = reflex_sights.."|autogun_rifle_killshot_sight_01|autogun_rifle_ak_sight_01",
+                    has = reflex_sights.."|autogun_rifle_killshot_sight_01|autogun_rifle_killshot_sight_02|autogun_rifle_ak_sight_01",
                 },
             },
             fix = {

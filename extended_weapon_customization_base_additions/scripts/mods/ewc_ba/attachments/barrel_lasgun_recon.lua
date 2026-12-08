@@ -42,4 +42,9 @@ return {
         icon_render_unit_rotation_offset = {90, -20, 90 - 30},
         icon_render_camera_position_offset = {-.115, -1.5, 0},
     },
+    lasgun_rifle_elysian_barrel_06 = {
+        replacement_path = _item_ranged.."/barrels/lasgun_rifle_elysian_barrel_06",
+        icon_render_unit_rotation_offset = {90, -20, 90 - 30},
+        icon_render_camera_position_offset = {-.115, -1.5, 0},
+    },
 }

@@ -44,6 +44,11 @@ return {
         icon_render_unit_rotation_offset = {90, -30, 0},
         icon_render_camera_position_offset = {0, -1.5, .5},
     },
+    ["2h_force_sword_hilt_06"] = {
+        replacement_path = _item_melee.."/hilts/2h_force_sword_hilt_06",
+        icon_render_unit_rotation_offset = {90, -30, 0},
+        icon_render_camera_position_offset = {0, -1.5, .5},
+    },
     ["2h_force_sword_hilt_ml01"] = {
         replacement_path = _item_melee.."/hilts/2h_force_sword_hilt_ml01",
         icon_render_unit_rotation_offset = {90, -30, 0},

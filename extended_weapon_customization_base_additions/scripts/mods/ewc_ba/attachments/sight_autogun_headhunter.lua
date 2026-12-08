@@ -22,4 +22,9 @@ return {
         icon_render_unit_rotation_offset = {90, 0, -95},
         icon_render_camera_position_offset = {.035, -.1, .175},
     },
+    autogun_rifle_killshot_sight_02 = {
+        replacement_path = _item_ranged.."/sights/autogun_rifle_killshot_sight_02",
+        icon_render_unit_rotation_offset = {90, 0, -95},
+        icon_render_camera_position_offset = {.035, -.1, .175},
+    },
 }

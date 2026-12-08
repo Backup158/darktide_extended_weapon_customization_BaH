@@ -147,6 +147,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 20, 90 - 40},
                 icon_render_camera_position_offset = {-.45, -9, 1},
             },
+            rippergun_rifle_receiver_10 = {
+                replacement_path = _item_ranged.."/recievers/rippergun_rifle_receiver_10",
+                icon_render_unit_rotation_offset = {90, 20, 90 - 40},
+                icon_render_camera_position_offset = {-.45, -9, 1},
+            },
             rippergun_rifle_receiver_11 = {
                 replacement_path = _item_ranged.."/recievers/rippergun_rifle_receiver_11",
                 icon_render_unit_rotation_offset = {90, 20, 90 - 40},
@@ -194,6 +199,11 @@ return {
                 icon_render_unit_rotation_offset = {90, -30, 0},
                 icon_render_camera_position_offset = {-.05, -5, 0},
             },
+            rippergun_rifle_magazine_08 = {
+                replacement_path = _item_ranged.."/magazines/rippergun_rifle_magazine_08",
+                icon_render_unit_rotation_offset = {90, -30, 0},
+                icon_render_camera_position_offset = {-.05, -5, 0},
+            },
             rippergun_rifle_magazine_09 = {
                 replacement_path = _item_ranged.."/magazines/rippergun_rifle_magazine_09",
                 icon_render_unit_rotation_offset = {90, -30, 0},
@@ -228,6 +238,11 @@ return {
             },
             rippergun_rifle_handle_05 = {
                 replacement_path = _item_ranged.."/handles/rippergun_rifle_handle_05",
+                icon_render_unit_rotation_offset = {90, -30, 0},
+                icon_render_camera_position_offset = {.1, -3, 0},
+            },
+            rippergun_rifle_handle_06 = {
+                replacement_path = _item_ranged.."/handles/rippergun_rifle_handle_06",
                 icon_render_unit_rotation_offset = {90, -30, 0},
                 icon_render_camera_position_offset = {.1, -3, 0},
             },

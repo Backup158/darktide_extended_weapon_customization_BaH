@@ -47,6 +47,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 0, 30},
                 icon_render_camera_position_offset = {.075, -1, .05},
             },
+            boltgun_pistol_grip_04 = {
+                replacement_path = _item_ranged.."/grips/boltgun_pistol_grip_04",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {.075, -1, .05},
+            },
             boltgun_pistol_grip_ml01 = {
                 replacement_path = _item_ranged.."/grips/boltgun_pistol_grip_ml01",
                 icon_render_unit_rotation_offset = {90, 0, 30},
@@ -99,6 +104,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 0, 45},
                 icon_render_camera_position_offset = {-.11, -1.75, .25},
             },
+            boltgun_pistol_receiver_10 = {
+                replacement_path = _item_ranged.."/recievers/boltgun_pistol_receiver_10",
+                icon_render_unit_rotation_offset = {90, 0, 45},
+                icon_render_camera_position_offset = {-.11, -1.75, .25},
+            },
             boltgun_pistol_receiver_ml01 = {
                 replacement_path = _item_ranged.."/recievers/boltgun_pistol_receiver_ml01",
                 icon_render_unit_rotation_offset = {90, 0, 45},
@@ -138,6 +148,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 0, 45},
                 icon_render_camera_position_offset = {-.08, -.5, .15},
             },
+            boltgun_pistol_barrel_05 = {
+                replacement_path = _item_ranged.."/barrels/boltgun_pistol_barrel_05",
+                icon_render_unit_rotation_offset = {90, 0, 45},
+                icon_render_camera_position_offset = {-.08, -.5, .15},
+            },
         },
         sight = {
             boltgun_pistol_sight_01 = {
@@ -152,6 +167,11 @@ return {
             },
             boltgun_pistol_sight_03 = {
                 replacement_path = _item_ranged.."/sights/boltgun_pistol_sight_03",
+                icon_render_unit_rotation_offset = {90, 0, -95},
+                icon_render_camera_position_offset = {.035, -.1, .175},
+            },
+            boltgun_pistol_sight_04 = {
+                replacement_path = _item_ranged.."/sights/boltgun_pistol_sight_04",
                 icon_render_unit_rotation_offset = {90, 0, -95},
                 icon_render_camera_position_offset = {.035, -.1, .175},
             },

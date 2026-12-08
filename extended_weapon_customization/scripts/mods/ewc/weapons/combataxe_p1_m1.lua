@@ -73,6 +73,11 @@ return {
                 icon_render_unit_rotation_offset = {90, -30, 0},
                 icon_render_camera_position_offset = {-.05, -1.5, .2},
             },
+            axe_grip_09 = {
+                replacement_path = _item_melee.."/grips/axe_grip_09",
+                icon_render_unit_rotation_offset = {90, -30, 0},
+                icon_render_camera_position_offset = {-.05, -1.5, .2},
+            },
         },
         head = {
             axe_head_01 = {
@@ -107,6 +112,11 @@ return {
             },
             axe_head_07 = {
                 replacement_path = _item_melee.."/heads/axe_head_07",
+                icon_render_unit_rotation_offset = {90, 30, 0},
+                icon_render_camera_position_offset = {-.17, -2.75, .3},
+            },
+            axe_head_08 = {
+                replacement_path = _item_melee.."/heads/axe_head_08",
                 icon_render_unit_rotation_offset = {90, 30, 0},
                 icon_render_camera_position_offset = {-.17, -2.75, .3},
             },
@@ -149,6 +159,11 @@ return {
             },
             axe_pommel_07 = {
                 replacement_path = _item_melee.."/pommels/axe_pommel_07",
+                icon_render_unit_rotation_offset = {90, 45, 0},
+                icon_render_camera_position_offset = {0, -.5, .05},
+            },
+            axe_pommel_08 = {
+                replacement_path = _item_melee.."/pommels/axe_pommel_08",
                 icon_render_unit_rotation_offset = {90, 45, 0},
                 icon_render_camera_position_offset = {0, -.5, .05},
             },

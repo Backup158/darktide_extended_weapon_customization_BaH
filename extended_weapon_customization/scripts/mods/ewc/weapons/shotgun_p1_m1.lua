@@ -47,6 +47,18 @@ return {
                 icon_render_camera_position_offset = {-.05, -1.5, .15},
                 hide_from_selection = true,
             },
+            shotgun_rifle_sight_05 = {
+                replacement_path = _item_ranged.."/sights/shotgun_rifle_sight_05",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {-.05, -1.5, .15},
+                hide_from_selection = true,
+            },
+            shotgun_rifle_sight_06 = {
+                replacement_path = _item_ranged.."/sights/shotgun_rifle_sight_06",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {-.05, -1.5, .15},
+                hide_from_selection = true,
+            },
         },
         underbarrel = {
             shotgun_rifle_underbarrel_01 = {
@@ -105,6 +117,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 0, 30},
                 icon_render_camera_position_offset = {-.1, -2.25, .15},
             },
+            shotgun_pump_action_underbarrel_04 = {
+                replacement_path = _item_ranged.."/underbarrels/shotgun_pump_action_underbarrel_04",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {-.1, -2.25, .15},
+            },
         },
         receiver = {
             shotgun_rifle_receiver_01 = {
@@ -124,6 +141,11 @@ return {
             },
             shotgun_rifle_receiver_04 = {
                 replacement_path = _item_ranged.."/recievers/shotgun_rifle_receiver_04",
+                icon_render_unit_rotation_offset = {90, 0, 45},
+                icon_render_camera_position_offset = {-.15, -1.75, .25},
+            },
+            shotgun_rifle_receiver_05 = {
+                replacement_path = _item_ranged.."/recievers/shotgun_rifle_receiver_05",
                 icon_render_unit_rotation_offset = {90, 0, 45},
                 icon_render_camera_position_offset = {-.15, -1.75, .25},
             },
@@ -256,7 +278,7 @@ return {
                 },
                 sight = {
                     has = "shotgun_rifle_sight_01",
-                    missing = "shotgun_rifle_sight_04",
+                    missing = "shotgun_rifle_sight_04|shotgun_rifle_sight_05|shotgun_rifle_sight_06",
                 }
             },
             fix = {
@@ -271,7 +293,7 @@ return {
                     has = short_barrels,
                 },
                 sight = {
-                    has = "shotgun_rifle_sight_04",
+                    has = "shotgun_rifle_sight_04|shotgun_rifle_sight_05|shotgun_rifle_sight_06",
                     missing = "shotgun_rifle_sight_01",
                 }
             },

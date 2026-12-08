@@ -47,6 +47,12 @@ return {
         icon_render_camera_position_offset = {0, -4, .95},
         damage_type = "metal_slashing_heavy",
     },
+    ["2h_force_sword_blade_06"] = {
+        replacement_path = _item_melee.."/blades/2h_force_sword_blade_06",
+        icon_render_unit_rotation_offset = {90, -30, 0},
+        icon_render_camera_position_offset = {0, -4, .95},
+        damage_type = "metal_slashing_heavy",
+    },
     ["2h_force_sword_blade_ml01"] = {
         replacement_path = _item_melee.."/blades/2h_force_sword_blade_ml01",
         icon_render_unit_rotation_offset = {90, -30, 0},

@@ -153,7 +153,7 @@ local fixes = {
                     has = long_barrels,
                 },
                 sight = {
-                    missing = "shotgun_rifle_sight_04",
+                    missing = "shotgun_rifle_sight_04|shotgun_rifle_sight_05|shotgun_rifle_sight_06",
                 },
                 sight_2 = {
                     missing = scopes,

@@ -96,6 +96,11 @@ return {
                 icon_render_unit_rotation_offset = {90, -10, 30},
                 icon_render_camera_position_offset = {.1, -1.5, .2},
             },
+            lasgun_rifle_stock_09 = {
+                replacement_path = _item_ranged.."/stocks/lasgun_rifle_stock_09",
+                icon_render_unit_rotation_offset = {90, -10, 30},
+                icon_render_camera_position_offset = {.1, -1.5, .2},
+            },
         }, stock_common),
         muzzle = muzzle_lasgun_infantry,
         receiver = {
@@ -126,6 +131,11 @@ return {
             },
             lasgun_rifle_receiver_06 = {
                 replacement_path = _item_ranged.."/recievers/lasgun_rifle_receiver_06",
+                icon_render_unit_rotation_offset = {90, 0, 45},
+                icon_render_camera_position_offset = {-.15, -2.75, .25},
+            },
+            lasgun_rifle_receiver_07 = {
+                replacement_path = _item_ranged.."/recievers/lasgun_rifle_receiver_07",
                 icon_render_unit_rotation_offset = {90, 0, 45},
                 icon_render_camera_position_offset = {-.15, -2.75, .25},
             },

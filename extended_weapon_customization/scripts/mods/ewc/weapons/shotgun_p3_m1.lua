@@ -40,6 +40,12 @@ return {
                 icon_render_camera_position_offset = {-.05, -1.5, .15},
                 hide_from_selection = true,
             },
+            shotgun_pump_action_sight_03 = {
+                replacement_path = _item_ranged.."/sights/shotgun_pump_action_sight_03",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {-.05, -1.5, .15},
+                hide_from_selection = true,
+            },
         },
         underbarrel = {
             shotgun_pump_action_underbarrel_01 = {
@@ -55,6 +61,11 @@ return {
             --},
             shotgun_pump_action_underbarrel_03 = {
                 replacement_path = _item_ranged.."/underbarrels/shotgun_pump_action_underbarrel_03",
+                icon_render_unit_rotation_offset = {90, 0, 30},
+                icon_render_camera_position_offset = {-.1, -2.25, .15},
+            },
+            shotgun_pump_action_underbarrel_04 = {
+                replacement_path = _item_ranged.."/underbarrels/shotgun_pump_action_underbarrel_04",
                 icon_render_unit_rotation_offset = {90, 0, 30},
                 icon_render_camera_position_offset = {-.1, -2.25, .15},
             },
@@ -80,6 +91,11 @@ return {
                 icon_render_unit_rotation_offset = {90, 0, 45},
                 icon_render_camera_position_offset = {-.15, -1.75, .25},
             },
+            shotgun_rifle_receiver_05 = {
+                replacement_path = _item_ranged.."/recievers/shotgun_rifle_receiver_05",
+                icon_render_unit_rotation_offset = {90, 0, 45},
+                icon_render_camera_position_offset = {-.15, -1.75, .25},
+            },
             shotgun_rifle_receiver_ml01 = {
                 replacement_path = _item_ranged.."/recievers/shotgun_rifle_receiver_ml01",
                 icon_render_unit_rotation_offset = {90, 0, 45},
@@ -94,6 +110,11 @@ return {
             },
             shotgun_pump_action_stock_03 = {
                 replacement_path = _item_ranged.."/stocks/shotgun_pump_action_stock_03",
+                icon_render_unit_rotation_offset = {90, -10, 30},
+                icon_render_camera_position_offset = {.15, -2, .2},
+            },
+            shotgun_pump_action_stock_04 = {
+                replacement_path = _item_ranged.."/stocks/shotgun_pump_action_stock_04",
                 icon_render_unit_rotation_offset = {90, -10, 30},
                 icon_render_camera_position_offset = {.15, -2, .2},
             },
@@ -114,6 +135,11 @@ return {
                 icon_render_unit_rotation_offset = {90, -20, 90 - 30},
                 icon_render_camera_position_offset = {-.25, -2.5, 0},
             },
+            shotgun_pump_action_barrel_04 = {
+                replacement_path = _item_ranged.."/barrels/shotgun_pump_action_barrel_04",
+                icon_render_unit_rotation_offset = {90, -20, 90 - 30},
+                icon_render_camera_position_offset = {-.25, -2.5, 0},
+            },
             shotgun_pump_action_barrel_ml01 = {
                 replacement_path = _item_ranged.."/barrels/shotgun_pump_action_barrel_ml01",
                 icon_render_unit_rotation_offset = {90, -20, 90 - 30},
@@ -128,7 +154,7 @@ return {
                     has = shotgun_receivers,
                 },
                 sight = {
-                    missing = "shotgun_pump_action_sight_01",
+                    missing = "shotgun_pump_action_sight_01|shotgun_pump_action_sight_03",
                 }
             },
             fix = {

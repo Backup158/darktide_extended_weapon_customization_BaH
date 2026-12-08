@@ -43,6 +43,11 @@ return {
                 icon_render_unit_rotation_offset = {90, -30, 0},
                 icon_render_camera_position_offset = {0, -10, 1.25},
             },
+            ogryn_hammer_shaft_04 = {
+                replacement_path = _item_melee.."/shafts/ogryn_hammer_shaft_04",
+                icon_render_unit_rotation_offset = {90, -30, 0},
+                icon_render_camera_position_offset = {0, -10, 1.25},
+            },
             ogryn_hammer_shaft_ml01 = {
                 replacement_path = _item_melee.."/shafts/ogryn_hammer_shaft_ml01",
                 icon_render_unit_rotation_offset = {90, -30, 0},
@@ -57,6 +62,11 @@ return {
             },
             ogryn_hammer_2h_head_02 = {
                 replacement_path = _item_melee.."/heads/ogryn_hammer_2h_head_02",
+                icon_render_unit_rotation_offset = {90, -30, 30},
+                icon_render_camera_position_offset = {.1, -11, 1.25},
+            },
+            ogryn_hammer_2h_head_04 = {
+                replacement_path = _item_melee.."/heads/ogryn_hammer_2h_head_04",
                 icon_render_unit_rotation_offset = {90, -30, 30},
                 icon_render_camera_position_offset = {.1, -11, 1.25},
             },
