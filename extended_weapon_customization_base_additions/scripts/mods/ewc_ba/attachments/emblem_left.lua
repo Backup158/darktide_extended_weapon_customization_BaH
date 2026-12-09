@@ -107,4 +107,19 @@ return {
         icon_render_unit_rotation_offset = {-90, 180, 10},
         icon_render_camera_position_offset = {.0075, 0, .15},
     },
+    flamer_pistol_emblem_01 = {
+        replacement_path = _item_ranged.."/emblems/flamer_pistol_emblem_01",
+        icon_render_unit_rotation_offset = {-90, 180, 10},
+        icon_render_camera_position_offset = {.0075, 0, .15},
+    },
+    flamer_pistol_emblem_deluxe01 = {
+        replacement_path = _item_ranged.."/emblems/flamer_pistol_emblem_deluxe01",
+        icon_render_unit_rotation_offset = {-90, 180, 10},
+        icon_render_camera_position_offset = {.0075, 0, .15},
+    },
+    flamer_pistol_emblem_ml01 = {
+        replacement_path = _item_ranged.."/emblems/flamer_pistol_emblem_ml01",
+        icon_render_unit_rotation_offset = {-90, 180, 10},
+        icon_render_camera_position_offset = {.0075, 0, .15},
+    },
 }
