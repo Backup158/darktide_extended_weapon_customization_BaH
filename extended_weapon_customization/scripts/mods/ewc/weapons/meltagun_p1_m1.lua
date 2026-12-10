@@ -111,5 +111,19 @@ return {
                 icon_render_camera_position_offset = {-.15, -1.75, .25},
             },
         }
+    },
+    fixes = {
+        {attachment_slot = "grip",
+            requirements = {
+                grip = {
+                    has = "melta_gun_grip_01"
+                }
+            },
+            fix = {
+                offset = {
+                    position = vector3_box(0, 0.07, 0.033)
+                }
+            },
+        },
     }
 }
