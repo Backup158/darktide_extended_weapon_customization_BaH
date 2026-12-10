@@ -25,6 +25,7 @@ local emblem_left = mod:io_dofile("extended_weapon_customization/scripts/mods/ew
 
 local _item = "content/items/weapons/player"
 local _item_ranged = _item.."/ranged"
+local _item_empty_trinket = _item.."/trinkets/unused_trinket"
 
 return {
     attachments = {
@@ -100,4 +101,46 @@ return {
             },
         },
     },
+    -- By default, the Hand Flamer won't parent the emblems to anything. For some reason.
+    attachment_slots = {
+        emblem_left = {
+            parent_slot = "receiver",
+            default_path = _item_empty_trinket,
+            fix = {
+                offset = {
+                    position = vector3_box(0, 0, 0),
+                    rotation = vector3_box(0, 0, 0),
+                    scale = vector3_box(1, 1, 1),
+                    node = "ap_emblem_left",
+                },
+            },
+        },
+        emblem_right = {
+            parent_slot = "receiver",
+            default_path = _item_empty_trinket,
+            fix = {
+                offset = {
+                    position = vector3_box(0, 0, 0),
+                    rotation = vector3_box(0, 0, 0),
+                    scale = vector3_box(1, 1, 1),
+                    node = "ap_emblem_right",
+                },
+            },
+        },
+    },
+    fixes = {
+        -- The deluxe receiver has baked AO for the emblem shadows. Automatically equip that to cover it up.
+        {attachment_slot = "emblem_right",
+            requirements = {
+                receiver = {
+                    has = "flamer_pistol_receiver_deluxe01"
+                }
+            },
+            fix = {
+                attach  = {
+                    emblem_right = "flamer_pistol_emblem_deluxe01",
+                },
+            },
+        },
+    }
 }
