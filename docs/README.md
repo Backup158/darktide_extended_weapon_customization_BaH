@@ -57,6 +57,8 @@ Based on the pinned scrollbar version (2026-07-12).
         - `MissionIntroView`
         - `LobbyView`
     - Reenables those hooks if randomization is enabled mid-game, piggybacking off `mod._on_setting_changed` in **ewc.lua**
+- Fixed Brutal Momentum visually not working in live matches, and failing in self-hosted matches (**patches/action_sweep.lua**) -- Thanks Aristotail and Geoff from Accounting!
+    - Weapons with Brutal Momentum would not get infinite cleave from killing the first target with the weakspot hit. This was most apparent with Combat Axes because of their low native cleave values, which would show the axe abruptly stopping at the first target. In live matches, the actual effect would work but visually bug out. In the Psykhanium, it would actually prevent the cleave from applying.
 - [SN] Fixed crash from aiming a meltagun because of the update (**patches/alternate_fire.lua**) -- Thanks Geoff from Accounting!
     - Removed unused code
 - More robust input validation for fix requirements (**utilities/plugins.lua**)
