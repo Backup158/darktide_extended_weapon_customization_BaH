@@ -48,6 +48,7 @@ Based on the pinned scrollbar version (2026-07-12).
     - Hit results is used to find out which enemies should be gibbed with weapon types elsewhere.
     - Geoff found that instead of calling the actual attack functions, this could be found by hooking into `AttackReportManager.add_attack_result`, without affecting damage done. Code was refactored following this discovery.
     - [SN] Also prevented a crash from this update from occuring.
+- [SN] Fix sight reticles not appearing on any attachment besides those that'd have them by default. Issue [#9](https://github.com/Backup158/darktide_extended_weapon_customization_BaH/issues/9) -- Thanks Rhorse!
 - Update files for various parameter changes
     - [SN] `update_sound_hook` (**patches/action_shoot.lua**) -- Thanks Geoff from Accounting!
     - `_fetch_inventory_items` (**patches/inventory_weapon_cosmetics_view.lua**) -- Thanks Rhorse!
