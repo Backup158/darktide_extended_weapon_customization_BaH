@@ -48,8 +48,11 @@ Based on the pinned scrollbar version (2026-07-12).
     - Hit results is used to find out which enemies should be gibbed with weapon types elsewhere.
     - Geoff found that instead of calling the actual attack functions, this could be found by hooking into `AttackReportManager.add_attack_result`, without affecting damage done. Code was refactored following this discovery.
     - [SN] Also prevented a crash from this update from occuring.
-- [SN] Update files for variable renames -- Thanks Geoff from Accounting!
-    - **patches/action_shoot.lua**: in `update_sound_hook`
+- Update files for various parameter changes
+    - [SN] `update_sound_hook` (**patches/action_shoot.lua**) -- Thanks Geoff from Accounting!
+    - `_fetch_inventory_items` (**patches/inventory_weapon_cosmetics_view.lua**) -- Thanks Rhorse!
+        - "tab_contents" is no longer a parameter as of 1.10.0 (2025-12-02)
+        - Also changed in **patches/inventory_weapon_cosmetics_view/lifecycle.lua**
 - Refactored randomization mod options to avoid hooking functions that do nothing without -- Thanks Geoff from Accounting!
     - Disables some hooks in the following patches if player randomization is disabled: 
         - `PlayerHuskVisualLoadoutExtension`
@@ -64,9 +67,6 @@ Based on the pinned scrollbar version (2026-07-12).
 - More robust input validation for fix requirements (**utilities/plugins.lua**)
     - As-is, having malformed `requirements` for fixes would cause a backend error on launch, without indication of what went wrong
     - This checks for basic errors and logs hints for plugin authors
-- Cleaned up arguments for `_fetch_inventory_items` (**patches/inventory_weapon_cosmetics_view.lua**) -- Thanks Rhorse!
-    - "tab_contents" is no longer a parameter as of 1.10.0 (2025-12-02)
-    - Also changed in **patches/inventory_weapon_cosmetics_view/lifecycle.lua**
 - Defaulted randomization mod options to off due to the issues related to it (**ewc_data.lua**)
     - Namely, crashing upon hovering seemingly random parts
     - This change can be reverted if the root causes are solved
