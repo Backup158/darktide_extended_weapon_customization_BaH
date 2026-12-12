@@ -394,6 +394,10 @@ local mod = get_mod("extended_weapon_customization")
 local ScriptViewport = mod:original_require("scripts/foundation/utilities/script_viewport")
 local ScriptCamera = mod:original_require("scripts/foundation/utilities/script_camera")
 local ScriptWorld = mod:original_require("scripts/foundation/utilities/script_world")
+local Component = mod:original_require("scripts/utilities/component")
+local Action = mod:original_require("scripts/utilities/action/action")
+local WeaponTemplate = mod:original_require("scripts/utilities/weapon/weapon_template")
+local HoloSightTemplates = mod:original_require("scripts/settings/equipment/holo_sight_templates")
 
 -- ##### ┌─┐┌─┐┬─┐┌─┐┌─┐┬─┐┌┬┐┌─┐┌┐┌┌─┐┌─┐ ############################################################################
 -- ##### ├─┘├┤ ├┬┘├┤ │ │├┬┘│││├─┤││││  ├┤  ############################################################################
@@ -440,6 +444,10 @@ local ScriptWorld = mod:original_require("scripts/foundation/utilities/script_wo
     local mod_collect_fixes = mod.collect_fixes
     local mod_fetch_attachment = mod.fetch_attachment
     local mod_print = mod.print
+    local vector2 = Vector2
+    local unit_set_vector2_for_materials = unit.set_vector2_for_materials
+    local unit_set_unit_objects_visibility = unit.set_unit_objects_visibility
+    local component_get_components_by_name = Component.get_components_by_name
 --#endregion
 
 -- ##### ┌┬┐┌─┐┌┬┐┌─┐ #################################################################################################
@@ -590,6 +598,50 @@ SightExtension.update_zoom = function(self, viewport_name, default_vertical_fov,
 	end
 end
 
+SightExtension.update_reflex_sights = function(self, t, is_aiming)
+    local sights = self.reflex_sight_units
+    if not sights or #sights == 0 then return end
+
+    if not SightExtension.is_wielded(self) or not SightExtension.is_in_first_person_mode(self) then
+        self.reflex_sight_aiming = nil
+        self.reflex_sight_refresh_t = nil
+        return
+    end
+
+    local actions = self.reflex_weapon_actions
+    local action = actions and self.weapon_action_component and Action.current_action_settings_from_component(self.weapon_action_component, actions)
+    local inspecting = action and action.kind == "inspect" or false
+    is_aiming = not not is_aiming
+
+    local changed = self.reflex_sight_aiming ~= is_aiming or self.reflex_sight_inspecting ~= inspecting
+    if changed then
+        self.reflex_sight_aiming = is_aiming
+        self.reflex_sight_inspecting = inspecting
+        local template = HoloSightTemplates.default
+        self.reflex_sight_refresh_t = t + math.max(template.show_delay, template.hide_delay) + .05
+    elseif self.reflex_sight_refresh_t and t >= self.reflex_sight_refresh_t then
+        self.reflex_sight_refresh_t = nil
+    else
+        return
+    end
+
+    local template = HoloSightTemplates.default
+    local ring = is_aiming and template.ads_ring or template.hip_ring
+    local dot = is_aiming and template.ads_dot or template.hip_dot
+
+    for i = 1, #sights do
+        local sight = sights[i]
+        if unit_alive(sight.unit) then
+            if changed then
+                for _, component in ipairs(sight.components) do
+                    component:set_glass_visibility(not inspecting)
+                end
+            end
+            unit_set_vector2_for_materials(sight.unit, "optic_layers", vector2(ring, dot), true)
+        end
+    end
+end
+
 SightExtension.update = function(self, dt, t)
 
     local current_position = vector3_unbox(self.current_offset.position) or vector3_zero()
@@ -601,6 +653,7 @@ SightExtension.update = function(self, dt, t)
     local min_scale = offset.aim_scale or 1
 
     local is_aiming = SightExtension.is_aiming(self)
+    SightExtension.update_reflex_sights(self, t, is_aiming)
 
     if SightExtension.is_wielded(self) and SightExtension.is_in_first_person_mode(self) and (is_aiming or SightExtension.is_charging(self)) then
         local offset_position = offset.position and vector3_unbox(offset.position) or vector3_zero()
@@ -715,6 +768,11 @@ SightExtension.fetch_sight_offset = function(self, item)
     self.lense_2_unit = nil
     self.sight_unit = nil
     self.sight_default_scale = nil
+    self.reflex_sight_units = {}
+    self.reflex_sight_aiming = nil
+    self.reflex_sight_inspecting = nil
+    self.reflex_sight_refresh_t = nil
+    self.reflex_weapon_actions = nil
 
     pt.debug_sight = {0, 0, 0, 0, 0, 0}
 
@@ -747,6 +805,17 @@ SightExtension.fetch_sight_offset = function(self, item)
             self.sight_default_scale = vector3_box(vector3(1, 1, 1))
         end
 
+        local weapon_template = WeaponTemplate.weapon_template_from_item(self.weapon)
+        self.reflex_weapon_actions = weapon_template and weapon_template.actions
+
+        local reflex_slots = {}
+        for _, slot in ipairs({"sight", "sight_2"}) do
+            local item_path = mod_fetch_attachment(mod, self.weapon.attachments, slot)
+            if type(item_path) == "string" and string.find(item_path, "/sights/reflex_sight_", 1, true) then
+                reflex_slots[slot] = true
+            end
+        end
+
         local unit_1p, unit_3p, attachments_by_unit_1p, attachments_by_unit_3p = self.visual_loadout_extension:unit_and_attachments_from_slot(SLOT_SECONDARY)
         local attachments_1p = attachments_by_unit_1p and attachments_by_unit_1p[unit_1p]
         if attachments_1p then
@@ -758,6 +827,21 @@ SightExtension.fetch_sight_offset = function(self, item)
                     -- local attachment_slot_parts = mod:cached_split(attachment_slot_string, ".")
                     -- local attachment_slot = attachment_slot_parts and attachment_slot_parts[#attachment_slot_parts]
                     local attachment_slot = unit_get_data(attachment_unit, "attachment_slot")
+                    if not attachment_slot then
+                        local attachment_slot_long = unit_get_data(attachment_unit, "attachment_slot_long")
+                        attachment_slot = attachment_slot_long and string.match(attachment_slot_long, "[^.]+$")
+                    end
+
+                    if reflex_slots[attachment_slot] then
+                        local components = component_get_components_by_name(attachment_unit, "HoloSight") or {}
+                        if #components > 0 then
+                            unit_set_unit_objects_visibility(attachment_unit, true, false)
+                        end
+                        self.reflex_sight_units[#self.reflex_sight_units + 1] = {
+                            unit = attachment_unit,
+                            components = components,
+                        }
+                    end
 
                     if attachment_slot == "lense_1" then
                         self.lense_1_unit = attachment_unit

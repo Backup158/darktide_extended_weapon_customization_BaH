@@ -370,6 +370,12 @@ SwayExtension.on_settings_changed = function(self)
     self.crouch_melee = mod:get("mod_option_crouch_melee")
 end
 
+-- The reload event is registered by init; refresh the cached settings on reload.
+SwayExtension.on_mod_reload = function(self)
+    self:on_settings_changed()
+end
+
+
 SwayExtension.on_cutscene = function(self, cutscene_playing)
     if not cutscene_playing then
         -- Execute "on_wield"
