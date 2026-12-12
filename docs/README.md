@@ -64,6 +64,9 @@ Based on the pinned scrollbar version (2026-07-12).
 - More robust input validation for fix requirements (**utilities/plugins.lua**)
     - As-is, having malformed `requirements` for fixes would cause a backend error on launch, without indication of what went wrong
     - This checks for basic errors and logs hints for plugin authors
+- Cleaned up arguments for `_fetch_inventory_items` (**patches/inventory_weapon_cosmetics_view.lua**) -- Thanks Rhorse!
+    - "tab_contents" is no longer a parameter as of 1.10.0 (2025-12-02)
+    - Also changed in **patches/inventory_weapon_cosmetics_view/lifecycle.lua**
 - Defaulted randomization mod options to off due to the issues related to it (**ewc_data.lua**)
     - Namely, crashing upon hovering seemingly random parts
     - This change can be reverted if the root causes are solved

@@ -184,13 +184,13 @@ mod:hook(CLASS.InventoryWeaponCosmeticsView, "cb_on_equip_pressed", function(fun
 end)
 
 -- Only fetch inventory items if not in customization menu; prevent crash
-mod:hook(CLASS.InventoryWeaponCosmeticsView, "_fetch_inventory_items", function(func, self, tabs_content, ...)
+mod:hook(CLASS.InventoryWeaponCosmeticsView, "_fetch_inventory_items", function(func, self, ...)
 	if mod.inventory_weapon_cosmetics_view_fetch_inventory_items(self) then
 		return
 	end
 
 	-- Original function
-	return func(self, tabs_content, ...)
+	return func(self, ...)
 end)
 
 -- Only handle input if item grid is not hovered or dropdown open

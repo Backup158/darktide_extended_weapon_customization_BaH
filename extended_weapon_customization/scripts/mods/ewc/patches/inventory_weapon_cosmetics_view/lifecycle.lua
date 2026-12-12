@@ -235,7 +235,7 @@ mod.inventory_weapon_cosmetics_view_on_enter = function(self)
 
 	self:present_grid_layout({})
 	self:_register_button_callbacks()
-	self:_fetch_inventory_items(tabs_content)
+	self:_fetch_inventory_items()
 	self:_setup_menu_tabs(tabs_content)
 	self:cb_switch_tab(1)
 
