@@ -167,6 +167,11 @@ Based on Nexus version (10 July 2026).
 - [DotD] Fix crash on opening cosmetics (**patches/ui_manager.lua**)
     - The create mannequin function from `Items` was moved to `ProfileUtils`
     - The parameters now take the unit and profile instead of unit and all the individual parts of the profile
+- [SN] Fix UI Widget render target crash from exiting the cosmetics menu (**patches/inventory_view_content_blueprints.lua**) -- Thanks... Claude? @CosmicXSolitude sent it, idk
+    - Whenever exiting the cosmetics tab, the game could crash
+    - This update's UI rendering changes affected pretty much any mod that made menu elements
+    - The fix was to always clear and hide everything when it's being destroyed
+    - This also lines up with some changes to `_remove_live_item_icon_cb_func` from 1.9.4
 - Add missing weapons -- Thanks Broccodile!
     - [DotD] Add support for new weapons and marks
         - `shotgun_p3_m1`: Huntsman's Shotgun
