@@ -61,7 +61,7 @@ mod:hook_require("scripts/ui/views/inventory_view/inventory_view_content_bluepri
         -- RenderTargetIconGeneratorBase.destroy moves the world spawner destroy before Renderer.destroy_resource
         -- Which doesn't really follow, so I looked further back on scripts/ui/views/inventory_view/inventory_view_content_blueprints
         -- It turns out this check was removed in v1.9.4 (2025-10-25), but we didn't get any crashes until 1.14.0 (2026-12-07) with the RenderTarget changes
-        -- So now, this is identical to vanilla
+        -- So now, this is identical to vanilla's _remove_package_item_icon_cb_func
         UIWidget.set_visible(widget, ui_renderer, false)
 
         local material_values = widget.style.icon.material_values
