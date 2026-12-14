@@ -51,16 +51,25 @@ mod:hook_require("scripts/ui/views/inventory_view/inventory_view_content_bluepri
     end
 
     local function _remove_live_item_icon_cb_func(widget, ui_renderer)
-        if widget.content.visible then
-            UIWidget.set_visible(widget, ui_renderer, false)
-            UIWidget.set_visible(widget, ui_renderer, true)
-        end
+        -- v1.14.0: Must ALWAYS release the retained material before the render target is unloaded. 
+        -- (Vanilla does this unconditionally. The old `if widget.content.visible` guard skipped it for
+        -- widgets outside of a ViewElementGrid - they never get `content.visible` - which left the
+        -- material holding the atlas render target and crashed in RenderTargetAtlasGenerator.)
+        -- Pass visibility is recomputed every draw, so there is no need to set it back to true.
+        -- @Backup158: The above comment was from an AI generated PR. From review, the information checks out, and testing was successful.
+        -- In 1.14.0, the main change in the source code I saw was that in scripts/ui/render_target_icon_generator_base.lua
+        -- RenderTargetIconGeneratorBase.destroy moves the world spawner destroy before Renderer.destroy_resource
+        -- Which doesn't really follow, so I looked further back on scripts/ui/views/inventory_view/inventory_view_content_blueprints
+        -- It turns out this check was removed in v1.9.4 (2025-10-25), but we didn't get any crashes until 1.14.0 (2026-12-07) with the RenderTarget changes
+        -- So now, this is identical to vanilla
+        UIWidget.set_visible(widget, ui_renderer, false)
 
         local material_values = widget.style.icon.material_values
 
         material_values.use_placeholder_texture = 1
         widget.content.use_placeholder_texture = material_values.use_placeholder_texture
         material_values.render_target = nil
+        material_values.texture_icon = nil
     end
 
     instance.gear_placement_slot = {
