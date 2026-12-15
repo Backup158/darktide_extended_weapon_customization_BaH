@@ -126,6 +126,10 @@ local SHIELD_WEAPONS = {
     "combatsword_shield_p1_m1",
     "combatsword_shield_p1_m2",
 }
+-- Backpacks that do not have the actual backpack
+-- @Backup158: Right now there's only one, but this can easily be a table as above. 
+--  Also note the plural for the table in the commented out code below in get_backpack
+local BACKPACK_OFFSET_EXCEPTION = "backpack_cherub_a"
 local ANIMATION_TABLE = {
     current = {},
     previous = {},
@@ -553,6 +557,15 @@ VisibleEquipmentExtension.get_backpack = function(self)
     local name = EMPTY_BACKPACK_DEV
     name = slot_gear_extra_cosmetic and slot_gear_extra_cosmetic.__master_item and slot_gear_extra_cosmetic.__master_item.dev_name
     name = slot_gear_extra_cosmetic and slot_gear_extra_cosmetic.dev_name
+
+    -- Primitive exception list
+    -- These backpacks should not apply the backpack offset values
+    -- Right now there's only one, so there's no need for the table yet
+    -- if table_contains(BACKPACK_OFFSET_EXCEPTIONS, name) then
+    if name == BACKPACK_OFFSET_EXCEPTION then
+        return false
+    end
+
     -- Return if name is not empty backpack
     return name ~= EMPTY_BACKPACK_DEV and name
 end

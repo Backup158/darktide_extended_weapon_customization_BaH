@@ -172,6 +172,10 @@ Based on Nexus version (10 July 2026).
     - This update's UI rendering changes affected pretty much any mod that made menu elements
     - The fix was to always clear and hide everything when it's being destroyed
     - This also lines up with some changes to `_remove_live_item_icon_cb_func` from 1.9.4
+- Added backpack exceptions (**extensions/visible_equipment_extension.lua**) -- Thanks Geoff from Accounting
+    - The cherub backpack goes in the backpack slot, but does not have an actual backpack model with nodes
+    - This adds a check to `get_backpack`
+    - This can easily be refactored later if there are more
 - Add missing weapons
     - [SN] Add support for new weapons -- Thanks TaKo!
         - `meltagun_p1_m1`: Meltagun
