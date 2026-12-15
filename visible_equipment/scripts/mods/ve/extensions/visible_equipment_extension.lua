@@ -123,6 +123,8 @@ local SHIELD_WEAPONS = {
     "shotpistol_shield_p1_m1",
     "shotpistol_shield_p1_m2",
     "shotpistol_shield_p1_m3",
+    "combatsword_shield_p1_m1",
+    "combatsword_shield_p1_m2",
 }
 local ANIMATION_TABLE = {
     current = {},
