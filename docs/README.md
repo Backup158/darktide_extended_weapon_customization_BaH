@@ -172,15 +172,23 @@ Based on Nexus version (10 July 2026).
     - This update's UI rendering changes affected pretty much any mod that made menu elements
     - The fix was to always clear and hide everything when it's being destroyed
     - This also lines up with some changes to `_remove_live_item_icon_cb_func` from 1.9.4
-- Add missing weapons -- Thanks Broccodile!
-    - [DotD] Add support for new weapons and marks
+- Add missing weapons
+    - [SN] Add support for new weapons -- Thanks TaKo!
+        - `meltagun_p1_m1`: Meltagun
+        - `flamer_pistol_p1_m1`: Hand Flamer
+        - `crossbow_p1_m1`: Stakethrower
+        - `maul_2h_p1_m1`: Mace of the Righteous
+        - `chainsword_2h_p2_m1`: Penitent Eviscerator
+        - `combatsword_shield_p1_m1`, `combatsword_shield_p1_m2`: Novitiate Blade and Shield 
+        - `combatsword_p4_m1`: Novitiate Blade
+    - [DotD] Add support for new weapons and marks -- Thanks Broccodile!
         - `shotgun_p3_m1`: Huntsman's Shotgun
         - `ogryn_hammer_2h_p1_m1`: Cruncher
         - `ogryn_thumper_p1_m3`: Thugshot
         - `ogryn_powermaul_slabshield_p1_m2`: Gromm Mk I & Mk V Battle Maul & Slab Shield
         - `powermaul_2h_p1_m2`: Krourk Mk VII Crusher
         - `shotgun_p2_m3`: Krourk Mk IV Double-Barrelled Shotgun
-    - [Skitarii] Add support for new melee weapons
+    - [Skitarii] Add support for new melee weapons -- Thanks Broccodile!
         - `powermaul_p3_m1`: Arc Maul
         - `powersword_p3_m1`: Mechanicus Power Sword
         - `transonic_sword_transonic_knife_p1_m1`: Paired Transonic Blades (I did these so send critiques to me)
