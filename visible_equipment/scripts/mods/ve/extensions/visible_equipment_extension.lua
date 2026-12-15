@@ -609,7 +609,17 @@ VisibleEquipmentExtension.is_ogryn = function(self)
 end
 
 VisibleEquipmentExtension.get_breed = function(self)
-    return self:is_ogryn() and "ogryn" or "human"
+    local archetype = self.profile and self.profile.archetype
+    local archetype_name = archetype and archetype.name
+    if archetype_name == "ogryn" then
+        return "ogryn"
+    -- Skitarii (cryptic) are taller than the average human and have a separate skeleton because of the legs and such. 
+    -- Practically, it's mainly the height difference that matters. 
+    -- Sisters Novitiates (dauntless) are similarly taller, but still use the human skeleton.
+    elseif archetype_name == "cryptic" then
+        return "cryptic"
+    end
+    return "human"
 end
 
 VisibleEquipmentExtension.slot_placement = function(self, obj, slot)
