@@ -66,6 +66,13 @@ local lasgun_p1_m1 = mod:io_dofile(weapons_folder.."lasgun_p1_m1")
 local lasgun_p2_m1 = mod:io_dofile(weapons_folder.."lasgun_p2_m1")
 local lasgun_p3_m1 = mod:io_dofile(weapons_folder.."lasgun_p3_m1")
 local saw_p1_m1 = mod:io_dofile(weapons_folder.."saw_p1_m1")
+local chainsword_2h_p2_m1 = mod:io_dofile(weapons_folder.."chainsword_2h_p2_m1")
+local maul_2h_p1_m1 = mod:io_dofile(weapons_folder.."maul_2h_p1_m1")
+local combatsword_p4_m1 = mod:io_dofile(weapons_folder.."combatsword_p4_m1")
+local combatsword_shield_p1_m1 = mod:io_dofile(weapons_folder.."combatsword_shield_p1_m1")
+local crossbow_p1_m1 = mod:io_dofile(weapons_folder.."crossbow_p1_m1")
+local meltagun_p1_m1 = mod:io_dofile(weapons_folder.."meltagun_p1_m1")
+local flamer_pistol_p1_m1 = mod:io_dofile(weapons_folder.."flamer_pistol_p1_m1")
 
 -- ##### ┌─┐┌─┐┬─┐┌─┐┌─┐┬─┐┌┬┐┌─┐┌┐┌┌─┐┌─┐ ############################################################################
 -- ##### ├─┘├┤ ├┬┘├┤ │ │├┬┘│││├─┤││││  ├┤  ############################################################################
@@ -146,6 +153,13 @@ local momentum = {
     lasgun_p2_m1 = table_clone_safe(lasgun_p2_m1.momentum),
     lasgun_p3_m1 = table_clone_safe(lasgun_p3_m1.momentum),
     saw_p1_m1 = table_clone_safe(saw_p1_m1.momentum),
+	chainsword_2h_p2_m1 = table_clone_safe(chainsword_2h_p2_m1.momentum),
+	maul_2h_p1_m1 = table_clone_safe(maul_2h_p1_m1.momentum),
+	combatsword_p4_m1 = table_clone_safe(combatsword_p4_m1.momentum),
+	combatsword_shield_p1_m1 = table_clone_safe(combatsword_shield_p1_m1.momentum),
+	crossbow_p1_m1 = table_clone_safe(crossbow_p1_m1.momentum),
+	meltagun_p1_m1 = table_clone_safe(meltagun_p1_m1.momentum),
+	flamer_pistol_p1_m1 = table_clone_safe(flamer_pistol_p1_m1.momentum),
     [WEAPON_MELEE] = {
         right = {
             momentum = vector3_box(1, 0, -3),
@@ -220,6 +234,7 @@ local momentum = {
         momentum.combatsword_p1_m3 = table_clone_safe(momentum.combatsword_p1_m1)
 		momentum.combatsword_p2_m3 = table_clone_safe(momentum.combatsword_p2_m1)
 		momentum.combatsword_p3_m3 = table_clone_safe(momentum.combatsword_p3_m1)
+        momentum.combatsword_shield_p1_m2 = table_clone_safe(momentum.combatsword_shield_p1_m1)
 		momentum.forcesword_p1_m3 = table_clone_safe(momentum.forcesword_p1_m1)
         momentum.powersword_p1_m3 = table_clone_safe(momentum.powersword_p1_m1)
         momentum.powersword_p1_m2 = table_clone_safe(momentum.powersword_p1_m1)

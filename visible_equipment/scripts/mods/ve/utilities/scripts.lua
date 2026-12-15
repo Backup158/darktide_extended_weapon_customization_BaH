@@ -63,6 +63,13 @@ local lasgun_p1_m1 = mod:io_dofile(weapons_folder.."lasgun_p1_m1")
 local lasgun_p2_m1 = mod:io_dofile(weapons_folder.."lasgun_p2_m1")
 local lasgun_p3_m1 = mod:io_dofile(weapons_folder.."lasgun_p3_m1")
 local saw_p1_m1 = mod:io_dofile(weapons_folder.."saw_p1_m1")
+local chainsword_2h_p2_m1 = mod:io_dofile(weapons_folder.."chainsword_2h_p2_m1")
+local maul_2h_p1_m1 = mod:io_dofile(weapons_folder.."maul_2h_p1_m1")
+local combatsword_p4_m1 = mod:io_dofile(weapons_folder.."combatsword_p4_m1")
+local combatsword_shield_p1_m1 = mod:io_dofile(weapons_folder.."combatsword_shield_p1_m1")
+local crossbow_p1_m1 = mod:io_dofile(weapons_folder.."crossbow_p1_m1")
+local meltagun_p1_m1 = mod:io_dofile(weapons_folder.."meltagun_p1_m1")
+local flamer_pistol_p1_m1 = mod:io_dofile(weapons_folder.."flamer_pistol_p1_m1")
 
 -- ##### ┌─┐┌─┐┬─┐┌─┐┌─┐┬─┐┌┬┐┌─┐┌┐┌┌─┐┌─┐ ############################################################################
 -- ##### ├─┘├┤ ├┬┘├┤ │ │├┬┘│││├─┤││││  ├┤  ############################################################################
@@ -134,7 +141,14 @@ local scripts = {
     lasgun_p1_m1 = lasgun_p1_m1.scripts,
     lasgun_p2_m1 = lasgun_p2_m1.scripts,
     lasgun_p3_m1 = lasgun_p3_m1.scripts,
-    saw_p1_m1 = saw_p1_m1.scripts
+    saw_p1_m1 = saw_p1_m1.scripts,
+	chainsword_2h_p2_m1 = chainsword_2h_p2_m1.scripts,
+	maul_2h_p1_m1 = maul_2h_p1_m1.scripts,
+	combatsword_p4_m1 = combatsword_p4_m1.scripts,
+	combatsword_shield_p1_m1 = combatsword_shield_p1_m1.scripts,
+	crossbow_p1_m1 = crossbow_p1_m1.scripts,
+	meltagun_p1_m1 = meltagun_p1_m1.scripts,
+	flamer_pistol_p1_m1 = flamer_pistol_p1_m1.scripts,
 }
 
 --#region Copies
@@ -180,6 +194,7 @@ local scripts = {
         scripts.combatsword_p2_m3 = table_clone_safe(scripts.combatsword_p2_m1)
         scripts.combatsword_p3_m2 = table_clone_safe(scripts.combatsword_p3_m1)
         scripts.combatsword_p3_m3 = table_clone_safe(scripts.combatsword_p3_m1)
+        scripts.combatsword_shield_p1_m2 = table_clone_safe(scripts.combatsword_shield_p1_m1)
         scripts.chainsword_p1_m2 = table_clone_safe(scripts.chainsword_p1_m1)
         scripts.forcesword_p1_m2 = table_clone_safe(scripts.forcesword_p1_m1)
         scripts.forcesword_p1_m3 = table_clone_safe(scripts.forcesword_p1_m1)

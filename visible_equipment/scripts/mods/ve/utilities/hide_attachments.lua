@@ -62,6 +62,13 @@ local lasgun_p1_m1 = mod:io_dofile(weapons_folder.."lasgun_p1_m1")
 local lasgun_p2_m1 = mod:io_dofile(weapons_folder.."lasgun_p2_m1")
 local lasgun_p3_m1 = mod:io_dofile(weapons_folder.."lasgun_p3_m1")
 local saw_p1_m1 = mod:io_dofile(weapons_folder.."saw_p1_m1")
+local chainsword_2h_p2_m1 = mod:io_dofile(weapons_folder.."chainsword_2h_p2_m1")
+local maul_2h_p1_m1 = mod:io_dofile(weapons_folder.."maul_2h_p1_m1")
+local combatsword_p4_m1 = mod:io_dofile(weapons_folder.."combatsword_p4_m1")
+local combatsword_shield_p1_m1 = mod:io_dofile(weapons_folder.."combatsword_shield_p1_m1")
+local crossbow_p1_m1 = mod:io_dofile(weapons_folder.."crossbow_p1_m1")
+local meltagun_p1_m1 = mod:io_dofile(weapons_folder.."meltagun_p1_m1")
+local flamer_pistol_p1_m1 = mod:io_dofile(weapons_folder.."flamer_pistol_p1_m1")
 
 -- ##### ┌─┐┌─┐┬─┐┌─┐┌─┐┬─┐┌┬┐┌─┐┌┐┌┌─┐┌─┐ ############################################################################
 -- ##### ├─┘├┤ ├┬┘├┤ │ │├┬┘│││├─┤││││  ├┤  ############################################################################
@@ -136,6 +143,13 @@ local hide_attachments = {
     lasgun_p2_m1 = table_clone_safe(lasgun_p2_m1.hide_attachments),
     lasgun_p3_m1 = table_clone_safe(lasgun_p3_m1.hide_attachments),
     saw_p1_m1 = table_clone_safe(saw_p1_m1.hide_attachments),
+	chainsword_2h_p2_m1 = table_clone_safe(chainsword_2h_p2_m1.hide_attachments),
+	maul_2h_p1_m1 = table_clone_safe(maul_2h_p1_m1.hide_attachments),
+	combatsword_p4_m1 = table_clone_safe(combatsword_p4_m1.hide_attachments),
+	combatsword_shield_p1_m1 = table_clone_safe(combatsword_shield_p1_m1.hide_attachments),
+	crossbow_p1_m1 = table_clone_safe(crossbow_p1_m1.hide_attachments),
+	meltagun_p1_m1 = table_clone_safe(meltagun_p1_m1.hide_attachments),
+	flamer_pistol_p1_m1 = table_clone_safe(flamer_pistol_p1_m1.hide_attachments),
 }
 
 --#region Copies
@@ -178,6 +192,7 @@ local hide_attachments = {
         hide_attachments.combatsword_p1_m3 = table_clone_safe(hide_attachments.combatsword_p1_m1)
 		hide_attachments.combatsword_p2_m3 = table_clone_safe(hide_attachments.combatsword_p2_m1)
 		hide_attachments.combatsword_p3_m3 = table_clone_safe(hide_attachments.combatsword_p3_m1)
+        hide_attachments.combatsword_shield_p1_m2 = table_clone_safe(hide_attachments.combatsword_shield_p1_m1)
 		hide_attachments.forcesword_p1_m3 = table_clone_safe(hide_attachments.forcesword_p1_m1)
         hide_attachments.powersword_p1_m3 = table_clone_safe(hide_attachments.powersword_p1_m1)
         hide_attachments.powersword_p1_m2 = table_clone_safe(hide_attachments.powersword_p1_m1)

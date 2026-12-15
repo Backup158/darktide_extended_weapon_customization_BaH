@@ -70,6 +70,13 @@ local lasgun_p1_m1 = mod:io_dofile(weapons_folder.."lasgun_p1_m1")
 local lasgun_p2_m1 = mod:io_dofile(weapons_folder.."lasgun_p2_m1")
 local lasgun_p3_m1 = mod:io_dofile(weapons_folder.."lasgun_p3_m1")
 local saw_p1_m1 = mod:io_dofile(weapons_folder.."saw_p1_m1")
+local chainsword_2h_p2_m1 = mod:io_dofile(weapons_folder.."chainsword_2h_p2_m1")
+local maul_2h_p1_m1 = mod:io_dofile(weapons_folder.."maul_2h_p1_m1")
+local combatsword_p4_m1 = mod:io_dofile(weapons_folder.."combatsword_p4_m1")
+local combatsword_shield_p1_m1 = mod:io_dofile(weapons_folder.."combatsword_shield_p1_m1")
+local crossbow_p1_m1 = mod:io_dofile(weapons_folder.."crossbow_p1_m1")
+local meltagun_p1_m1 = mod:io_dofile(weapons_folder.."meltagun_p1_m1")
+local flamer_pistol_p1_m1 = mod:io_dofile(weapons_folder.."flamer_pistol_p1_m1")
 
 -- ##### ┌─┐┌─┐┬─┐┌─┐┌─┐┬─┐┌┬┐┌─┐┌┐┌┌─┐┌─┐ ############################################################################
 -- ##### ├─┘├┤ ├┬┘├┤ │ │├┬┘│││├─┤││││  ├┤  ############################################################################
@@ -159,6 +166,13 @@ local sounds = {
     lasgun_p2_m1 = lasgun_p2_m1.sounds,
     lasgun_p3_m1 = lasgun_p3_m1.sounds,
     saw_p1_m1 = saw_p1_m1.sounds,
+	chainsword_2h_p2_m1 = chainsword_2h_p2_m1.sounds,
+	maul_2h_p1_m1 = maul_2h_p1_m1.sounds,
+	combatsword_p4_m1 = combatsword_p4_m1.sounds,
+	combatsword_shield_p1_m1 = combatsword_shield_p1_m1.sounds,
+	crossbow_p1_m1 = crossbow_p1_m1.sounds,
+	meltagun_p1_m1 = meltagun_p1_m1.sounds,
+	flamer_pistol_p1_m1 = flamer_pistol_p1_m1.sounds,
     default = {
         [WEAPON_MELEE] = {
             crouching = {
@@ -247,6 +261,7 @@ local sounds = {
         sounds.combatsword_p1_m3 = table_clone_safe(sounds.combatsword_p1_m1)
 		sounds.combatsword_p2_m3 = table_clone_safe(sounds.combatsword_p2_m1)
 		sounds.combatsword_p3_m3 = table_clone_safe(sounds.combatsword_p3_m1)
+        sounds.combatsword_shield_p1_m2 = table_clone_safe(sounds.combatsword_shield_p1_m1)
 		sounds.forcesword_p1_m3 = table_clone_safe(sounds.forcesword_p1_m1)
         sounds.powersword_p1_m3 = table_clone_safe(sounds.powersword_p1_m1)
         sounds.powersword_p1_m2 = table_clone_safe(sounds.powersword_p1_m1)

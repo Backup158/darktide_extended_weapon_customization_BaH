@@ -70,6 +70,13 @@ local lasgun_p1_m1 = mod:io_dofile(weapons_folder.."lasgun_p1_m1")
 local lasgun_p2_m1 = mod:io_dofile(weapons_folder.."lasgun_p2_m1")
 local lasgun_p3_m1 = mod:io_dofile(weapons_folder.."lasgun_p3_m1")
 local saw_p1_m1 = mod:io_dofile(weapons_folder.."saw_p1_m1")
+local chainsword_2h_p2_m1 = mod:io_dofile(weapons_folder.."chainsword_2h_p2_m1")
+local maul_2h_p1_m1 = mod:io_dofile(weapons_folder.."maul_2h_p1_m1")
+local combatsword_p4_m1 = mod:io_dofile(weapons_folder.."combatsword_p4_m1")
+local combatsword_shield_p1_m1 = mod:io_dofile(weapons_folder.."combatsword_shield_p1_m1")
+local crossbow_p1_m1 = mod:io_dofile(weapons_folder.."crossbow_p1_m1")
+local meltagun_p1_m1 = mod:io_dofile(weapons_folder.."meltagun_p1_m1")
+local flamer_pistol_p1_m1 = mod:io_dofile(weapons_folder.."flamer_pistol_p1_m1")
 
 -- ##### ┌─┐┌─┐┬─┐┌─┐┌─┐┬─┐┌┬┐┌─┐┌┐┌┌─┐┌─┐ ############################################################################
 -- ##### ├─┘├┤ ├┬┘├┤ │ │├┬┘│││├─┤││││  ├┤  ############################################################################
@@ -157,6 +164,13 @@ local animations = {
     lasgun_p2_m1 = lasgun_p2_m1.animations,
     lasgun_p3_m1 = lasgun_p3_m1.animations,
     saw_p1_m1 = saw_p1_m1.animations,
+	chainsword_2h_p2_m1 = chainsword_2h_p2_m1.animations,
+	maul_2h_p1_m1 = maul_2h_p1_m1.animations,
+	combatsword_p4_m1 = combatsword_p4_m1.animations,
+	combatsword_shield_p1_m1 = combatsword_shield_p1_m1.animations,
+	crossbow_p1_m1 = crossbow_p1_m1.animations,
+	meltagun_p1_m1 = meltagun_p1_m1.animations,
+	flamer_pistol_p1_m1 = flamer_pistol_p1_m1.animations,
     default = {
         right = {
             start = "step",
@@ -242,6 +256,7 @@ local animations = {
         animations.combatsword_p2_m3 = table_clone_safe(animations.combatsword_p2_m1)
         animations.combatsword_p3_m2 = table_clone_safe(animations.combatsword_p3_m1)
         animations.combatsword_p3_m3 = table_clone_safe(animations.combatsword_p3_m1)
+        animations.combatsword_shield_p1_m2 = table_clone_safe(animations.combatsword_shield_p1_m1)
         animations.chainsword_p1_m2 = table_clone_safe(animations.chainsword_p1_m1)
         animations.forcesword_p1_m2 = table_clone_safe(animations.forcesword_p1_m1)
         animations.forcesword_p1_m3 = table_clone_safe(animations.forcesword_p1_m1)
