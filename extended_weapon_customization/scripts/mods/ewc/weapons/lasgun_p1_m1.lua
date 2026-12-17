@@ -168,10 +168,14 @@ return {
     },
     fixes = {
         -- Tanith receiver has a shorter rail attach area, so the default rail causes it to extend above the barrel
+        -- @Backup158: I'm being extra specific here since plugin barrels/sights may have their own solutions. If not, just copy this.
         {attachment_slot = "rail",
             requirements = {
                 receiver = {
                     has = "lasgun_rifle_receiver_07"
+                },
+                barrel = {
+                    has = "lasgun_rifle_barrel_13"
                 },
                 sight = {
                     has = reflex_sights.."|"..scopes
