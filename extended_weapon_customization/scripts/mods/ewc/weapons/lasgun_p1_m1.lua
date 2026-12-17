@@ -167,7 +167,7 @@ return {
         barrel = table_merge_recursive_n(nil, barrel_lasgun_infantry, barrel_common),
     },
     fixes = {
-        -- Tanith receiver has a shorter rail attach area, so equipping the default rail causes it to float above the barrel
+        -- Tanith receiver has a shorter rail attach area, so the default rail causes it to extend above the barrel
         {attachment_slot = "rail",
             requirements = {
                 receiver = {
@@ -181,9 +181,10 @@ return {
                 },
             },
             fix = {
-                attach = {
-                    rail = "lasgun_pistol_rail_01",
-                    --rail = "stubgun_pistol_rail_off",
+                offset = {
+                    position = vector3_box(0, -0.014, 0),
+                    rotation = vector3_box(0, 0, 0),
+                    scale = vector3_box(1, 0.415, 1),
                 },
             },
         },
