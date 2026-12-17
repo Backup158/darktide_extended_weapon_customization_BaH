@@ -321,6 +321,7 @@ local animations = {
         animations.shotgun_p4_m3 = table_clone_safe(animations.shotgun_p4_m1)
         animations.bolter_p1_m2 = table_clone_safe(animations.bolter_p1_m1)
         animations.bolter_p1_m3 = table_clone_safe(animations.bolter_p1_m1)
+		animations.plasmagun_p1_m2 = table_clone_safe(animations.plasmagun_p1_m1)
         animations.lasgun_p1_m2 = table_clone_safe(animations.lasgun_p1_m1)
         animations.lasgun_p1_m3 = table_clone_safe(animations.lasgun_p1_m1)
         animations.lasgun_p2_m2 = table_clone_safe(animations.lasgun_p2_m1)

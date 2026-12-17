@@ -261,6 +261,7 @@ local hide_attachments = {
         hide_attachments.lasgun_p3_m2 = table_clone_safe(hide_attachments.lasgun_p3_m1)
         hide_attachments.lasgun_p3_m3 = table_clone_safe(hide_attachments.lasgun_p3_m1)
 		hide_attachments.bolter_p1_m3 = table_clone_safe(hide_attachments.bolter_p1_m1)
+		hide_attachments.plasmagun_p1_m2 = table_clone_safe(hide_attachments.plasmagun_p1_m1)
 		hide_attachments.lasgun_p1_m3 = table_clone_safe(hide_attachments.lasgun_p1_m1)
             hide_attachments.bot_laspistol_killshot = table_clone_safe(hide_attachments.laspistol_p1_m1)
             hide_attachments.bot_zola_laspistol = table_clone_safe(hide_attachments.laspistol_p1_m1)

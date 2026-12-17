@@ -305,6 +305,7 @@ local momentum = {
         momentum.lasgun_p3_m2 = table_clone_safe(momentum.lasgun_p3_m1)
         momentum.lasgun_p3_m3 = table_clone_safe(momentum.lasgun_p3_m1)
 		momentum.bolter_p1_m3 = table_clone_safe(momentum.bolter_p1_m1)
+		momentum.plasmagun_p1_m2 = table_clone_safe(momentum.plasmagun_p1_m1)
 		momentum.lasgun_p1_m3 = table_clone_safe(momentum.lasgun_p1_m1)
             momentum.bot_laspistol_killshot = table_clone_safe(momentum.laspistol_p1_m1)
             momentum.bot_zola_laspistol = table_clone_safe(momentum.laspistol_p1_m1)

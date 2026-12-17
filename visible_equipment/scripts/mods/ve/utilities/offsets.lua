@@ -286,6 +286,7 @@ local offsets = {
         offsets.lasgun_p3_m2 = table_clone_safe(offsets.lasgun_p3_m1)
         offsets.lasgun_p3_m3 = table_clone_safe(offsets.lasgun_p3_m1)
 		offsets.bolter_p1_m3 = table_clone_safe(offsets.bolter_p1_m1)
+		offsets.plasmagun_p1_m2 = table_clone_safe(offsets.plasmagun_p1_m1)
 		offsets.lasgun_p1_m3 = table_clone_safe(offsets.lasgun_p1_m1)
             offsets.bot_laspistol_killshot = table_clone_safe(offsets.laspistol_p1_m1)
             offsets.bot_zola_laspistol = table_clone_safe(offsets.laspistol_p1_m1)

@@ -264,6 +264,7 @@ local scripts = {
         scripts.lasgun_p2_m3 = table_clone_safe(scripts.lasgun_p2_m1)
         scripts.lasgun_p3_m2 = table_clone_safe(scripts.lasgun_p3_m1)
         scripts.lasgun_p3_m3 = table_clone_safe(scripts.lasgun_p3_m1)
+		scripts.plasmagun_p1_m2 = table_clone_safe(scripts.plasmagun_p1_m1)
             scripts.bot_laspistol_killshot = table_clone_safe(scripts.laspistol_p1_m1)
             scripts.bot_zola_laspistol = table_clone_safe(scripts.laspistol_p1_m1)
             scripts.high_bot_lasgun_killshot = table_clone_safe(scripts.lasgun_p1_m1)
