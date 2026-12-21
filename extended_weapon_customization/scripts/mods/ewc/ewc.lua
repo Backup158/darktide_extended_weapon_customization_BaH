@@ -112,6 +112,19 @@ mod.init = function(self)
     end
     -- Load packages
     self:load_packages()
+
+    -- @GeoffFromAccounting: Disable randomisation options on startup
+    if mod:get("mod_option_randomize_players") then
+        mod:set("mod_option_randomize_players", false, true)
+    end
+    
+    if mod:get("mod_option_randomize_store") then
+       mod:set("mod_option_randomize_store", false, true)
+    end
+
+    if mod:get("mod_option_randomize_reward") then
+        mod:set("mod_option_randomize_reward", false, true)
+    end
 end
 
 mod._on_all_mods_loaded = function(self)
@@ -127,6 +140,19 @@ end
 mod._on_setting_changed = function(self, setting_id)
     -- Trigger settings changed event
     managers.event:trigger("ewc_settings_changed")
+
+    -- @GeoffFromAccounting: Disable randomisation options even harder
+    if mod:get("mod_option_randomize_players") then
+        mod:set("mod_option_randomize_players", false)
+    end
+    
+    if mod:get("mod_option_randomize_store") then
+       mod:set("mod_option_randomize_store", false)
+    end
+
+    if mod:get("mod_option_randomize_reward") then
+        mod:set("mod_option_randomize_reward", false)
+    end
 
     -- @Backup158: hooks for randomization
     --  patches/player_husk_visual_loadout_extension.lua
@@ -257,7 +283,6 @@ mod:io_dofile(patches_path .. "mispredict_package_handler")
 mod:io_dofile(patches_path .. "player_unit_fx_extension")
 mod:io_dofile(patches_path .. "view_element_tab_menu")
 mod:io_dofile(patches_path .. "hud_element_crosshair")
-mod:io_dofile(patches_path .. "attack_report_manager")
 mod:io_dofile(patches_path .. "interactee_extension")
 mod:io_dofile(patches_path .. "equipment_component")
 mod:io_dofile(patches_path .. "item_icon_loader_ui")
