@@ -274,6 +274,98 @@ local extended_weapon_customization_plugin = {
             is_full_item = true,
             disable_vfx_spawner_exclusion = true,
         },
+        -- ##### Cloned Sights ##########################################################################################
+        [_item_ranged.."/sights/ba_reflex_sight_01"] = {
+            is_fallback_item = false,
+            show_in_1p = true,
+            base_unit = "content/characters/empty_item/empty_item",
+            item_list_faction = "Player",
+            tags = {},
+            only_show_in_1p = false,
+            feature_flags = {"FEATURE_item_retained"},
+            attach_node = "ap_sight_01",
+            resource_dependencies = {
+                ["content/characters/empty_item/empty_item"] = true,
+                ["content/weapons/player/attachments/sights/sight_reflex_01/sight_reflex_01"] = true},
+            attachments = {
+                ba_sight = {
+                    item = _item_ranged.."/sights/reflex_sight_01",
+                    fix = {
+                        offset = {
+                            scale = vector3_box(1, 1, 1)
+                        },
+                    },
+                },
+            },
+            workflow_checklist = {},
+            display_name = "n/a",
+            name = _item_ranged.."/sights/ba_reflex_sight_01",
+            workflow_state = "RELEASABLE",
+            is_full_item = true,
+            disable_vfx_spawner_exclusion = false,
+            wieldable_slot_scripts = {"HoloSight"}
+        },
+        [_item_ranged.."/sights/ba_reflex_sight_02"] = {
+            is_fallback_item = false,
+            show_in_1p = true,
+            base_unit = "content/characters/empty_item/empty_item",
+            item_list_faction = "Player",
+            tags = {},
+            only_show_in_1p = false,
+            feature_flags = {"FEATURE_item_retained"},
+            attach_node = "ap_sight_01",
+            resource_dependencies = {
+                ["content/characters/empty_item/empty_item"] = true,
+                ["content/weapons/player/attachments/sights/sight_reflex_02/sight_reflex_02"] = true},
+            attachments = {
+                ba_sight = {
+                    item = _item_ranged.."/sights/reflex_sight_02",
+                    fix = {
+                        offset = {
+                            scale = vector3_box(1, 1, 1)
+                        },
+                    },
+                },
+            },
+            workflow_checklist = {},
+            display_name = "n/a",
+            name = _item_ranged.."/sights/ba_reflex_sight_02",
+            workflow_state = "RELEASABLE",
+            is_full_item = true,
+            disable_vfx_spawner_exclusion = false,
+            wieldable_slot_scripts = {"HoloSight"}
+        },
+        [_item_ranged.."/sights/ba_reflex_sight_03"] = {
+            is_fallback_item = false,
+            show_in_1p = true,
+            base_unit = "content/characters/empty_item/empty_item",
+            item_list_faction = "Player",
+            tags = {},
+            only_show_in_1p = false,
+            feature_flags = {"FEATURE_item_retained"},
+            attach_node = "ap_sight_01",
+            resource_dependencies = {
+                ["content/characters/empty_item/empty_item"] = true,
+                ["content/weapons/player/attachments/sights/sight_reflex_03/sight_reflex_03"] = true},
+            attachments = {
+                ba_sight = {
+                    item = _item_ranged.."/sights/reflex_sight_03",
+                    fix = {
+                        offset = {
+                            scale = vector3_box(1, 1, 1)
+                        },
+                    },
+                },
+            },
+            workflow_checklist = {},
+            display_name = "n/a",
+            name = _item_ranged.."/sights/ba_reflex_sight_03",
+            workflow_state = "RELEASABLE",
+            is_full_item = true,
+            disable_vfx_spawner_exclusion = false,
+            wieldable_slot_scripts = {"HoloSight"}
+        },
+
         -- ##### Fake Sights ##########################################################################################
         [_item_ranged.."/sights/reflex_sight_show_01"] = {
             is_fallback_item = false,

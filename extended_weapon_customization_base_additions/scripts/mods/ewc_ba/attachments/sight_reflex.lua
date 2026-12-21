@@ -18,19 +18,19 @@ local _item_ranged = _item.."/ranged"
 
 return {
     reflex_sight_01 = {
-        replacement_path = _item_ranged.."/sights/reflex_sight_01",
+        replacement_path = _item_ranged.."/sights/ba_reflex_sight_01",
         icon_render_unit_rotation_offset = {90, 0, -95},
         icon_render_camera_position_offset = {.035, -.1, .175},
         alternate_fire = "ironsight",
     },
     reflex_sight_02 = {
-        replacement_path = _item_ranged.."/sights/reflex_sight_02",
+        replacement_path = _item_ranged.."/sights/ba_reflex_sight_02",
         icon_render_unit_rotation_offset = {90, 0, -95},
         icon_render_camera_position_offset = {.035, -.1, .175},
         alternate_fire = "ironsight",
     },
     reflex_sight_03 = {
-        replacement_path = _item_ranged.."/sights/reflex_sight_03",
+        replacement_path = _item_ranged.."/sights/ba_reflex_sight_03",
         icon_render_unit_rotation_offset = {90, 0, -95},
         icon_render_camera_position_offset = {.035, -.1, .175},
         alternate_fire = "ironsight",
