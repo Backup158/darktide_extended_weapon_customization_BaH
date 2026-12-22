@@ -54,13 +54,17 @@ Based on the pinned scrollbar version (2026-07-12).
     - `_fetch_inventory_items` (**patches/inventory_weapon_cosmetics_view.lua**) -- Thanks Rhorse!
         - "tab_contents" is no longer a parameter as of 1.10.0 (2025-12-02)
         - Also changed in **patches/inventory_weapon_cosmetics_view/lifecycle.lua**
-- Refactored randomization mod options to avoid hooking functions that do nothing without -- Thanks Geoff from Accounting!
-    - Disables some hooks in the following patches if player randomization is disabled: 
-        - `PlayerHuskVisualLoadoutExtension`
-        - `PlayerHuskFirstPersonExtension`
-        - `MissionIntroView`
-        - `LobbyView`
-    - Reenables those hooks if randomization is enabled mid-game, piggybacking off `mod._on_setting_changed` in **ewc.lua**
+- Completely disabled randomization for now. The code is still there, but it's been causing crashes for way too long. -- Thanks Geoff from Accounting!
+    - Namely, crashing upon hovering seemingly random parts
+    - Easily reverted once the root causes are solved
+    - ~~Defaulted randomization mod options to off due to the issues related to it~~ They are commented out entirely. (**ewc_data.lua**)
+    - Refactored randomization mod options to avoid hooking functions that end up doing nothing -- Thanks Geoff from Accounting!
+        - Disables some hooks in the following patches if player randomization is disabled: 
+            - `PlayerHuskVisualLoadoutExtension`
+            - `PlayerHuskFirstPersonExtension`
+            - `MissionIntroView`
+            - `LobbyView`
+        - Reenables those hooks if randomization is enabled mid-game, piggybacking off `mod._on_setting_changed` in **ewc.lua**
 - Fixed Brutal Momentum visually not working in live matches, and failing in self-hosted matches (**patches/action_sweep.lua**) -- Thanks Aristotail and Geoff from Accounting!
     - Weapons with Brutal Momentum would not get infinite cleave from killing the first target with the weakspot hit. This was most apparent with Combat Axes because of their low native cleave values, which would show the axe abruptly stopping at the first target. In live matches, the actual effect would work but visually bug out. In the Psykhanium, it would actually prevent the cleave from applying.
 - [SN] Fixed crash from aiming a meltagun because of the update (**patches/alternate_fire.lua**) -- Thanks Geoff from Accounting!
@@ -68,9 +72,6 @@ Based on the pinned scrollbar version (2026-07-12).
 - More robust input validation for fix requirements (**utilities/plugins.lua**)
     - As-is, having malformed `requirements` for fixes would cause a backend error on launch, without indication of what went wrong
     - This checks for basic errors and logs hints for plugin authors
-- Defaulted randomization mod options to off due to the issues related to it (**ewc_data.lua**)
-    - Namely, crashing upon hovering seemingly random parts
-    - This change can be reverted if the root causes are solved
 - [DotD] Add support for new weapons and marks -- Thanks to Geoff from Accounting!
     - `shotgun_p3_m1`, Huntsman Shotgun; `ogryn_hammer_2h_p1_m1`, Cruncher
     - `ogryn_thumper_p1_m3`, Thugshot; `ogryn_powermaul_slabshield_p1_m2`; `powermaul_2h_p1_m2`; `shotgun_p2_m3`
