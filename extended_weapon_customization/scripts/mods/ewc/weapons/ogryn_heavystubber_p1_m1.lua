@@ -28,6 +28,9 @@ local _item = "content/items/weapons/player"
 local _item_melee = _item.."/melee"
 local _item_ranged = _item.."/ranged"
 
+-- @Backup158: Normally I would expect these types of fixes in Base Additions, but Fatshark fucked up the base model...
+local ogryn_heavystubber_p1_magazines = "stubgun_heavy_ogryn_magazine_01|stubgun_heavy_ogryn_magazine_02|stubgun_heavy_ogryn_magazine_03|stubgun_heavy_ogryn_magazine_04|stubgun_heavy_ogryn_magazine_05|stubgun_heavy_ogryn_magazine_06|stubgun_heavy_ogryn_magazine_07|stubgun_heavy_ogryn_magazine_ml01"
+
 return {
     attachments = {
         emblem_left = emblem_left,
@@ -187,4 +190,23 @@ return {
             },
         },
     },
+    fixes = {
+        -- @Backup158: Really stupid adjustment because Fatshark put the node higher than usual
+        -- I'm only making the fix apply to the magazines here, in case some plugin needs a specific fix for their magazine on this receiver, and I don't want to induce the Lottery
+        {attachment_slot = "magazine",
+            requirements = { 
+                receiver = {
+                    has = "stubgun_heavy_ogryn_receiver_07",
+                },
+                magazine = {
+                    has = ogryn_heavystubber_p1_magazines,
+                },
+            },
+            fix = {
+                offset = {
+                    position = vector3_box(0, 0.08, -0.06),
+                },
+            },
+        },
+    }
 }
