@@ -121,7 +121,7 @@ Based on the pinned scrollbar version (2026-07-12).
     - We found that loading `transonic_weapon_colors` before EWC or the MasterItems patch would cause crashes or break functionality
 - Add **info.json** metadata file
     - This was introduced by DMF 26.08.19
-    - I set the version to `<current>_dotd_<n>`. Feel free to change
+    - I set the version to `<current>_discord_<n>`. Feel free to change
 
 ## Extended Weapon Customization - Base Additions
 Based on the Nexus version (1.04 - 2026-07-10)
@@ -160,7 +160,7 @@ Based on the Nexus version (1.04 - 2026-07-10)
     - I got lazy and there's way too many to keep track of. I think you get the idea at this point.
 - Add **info.json** metadata file
     - This was introduced by DMF 26.08.19
-    - I set the version to `<current>_dotd_<n>`. Feel free to change
+    - I set the version to `<current>_discord_<n>`. Feel free to change
 
 ## Visible Equipment
 Based on Nexus version (10 July 2026).
