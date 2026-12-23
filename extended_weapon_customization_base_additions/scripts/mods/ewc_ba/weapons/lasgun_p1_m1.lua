@@ -127,9 +127,18 @@ local fixes = {
         },
         {attachment_slot = "rail",
             requirements = {
+                receiver = {
+                    missing = "lasgun_rifle_receiver_07"
+                },
+                barrel = {
+                    missing = "lasgun_rifle_barrel_13"
+                },
                 sight = {
                     has = reflex_sights,
                 },
+                rail = {
+                    has = "lasgun_rifle_rail_02|stubgun_pistol_rail_off"
+                }
             },
             fix = {
                 attach = {
@@ -143,8 +152,37 @@ local fixes = {
                 },
             },
         },
+        {attachment_slot = "rail",
+            requirements = {
+                receiver = {
+                    has = "lasgun_rifle_receiver_07"
+                },
+                barrel = {
+                    has = "lasgun_rifle_barrel_13"
+                },
+                sight = {
+                    has = reflex_sights
+                },
+                rail = {
+                    has = "lasgun_rifle_rail_01"
+                }
+            },
+            fix = {
+                attach = {
+                    rail = "lasgun_rifle_rail_02",
+                },
+                offset = {
+                    position = vector3_box(0, 0, 0),
+                    rotation = vector3_box(0, 0, 0),
+                    scale = vector3_box(1, 1, 1),
+                },
+            },
+        },
         {attachment_slot = "receiver",
             requirements = {
+                receiver = {
+                    missing = "lasgun_rifle_receiver_07"
+                },
                 sight = {
                     has = scopes,
                 },
