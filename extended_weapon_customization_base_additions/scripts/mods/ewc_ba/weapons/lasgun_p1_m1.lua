@@ -152,6 +152,9 @@ local fixes = {
                 },
             },
         },
+        -- Tanith receiver has a shorter rail mount area that only fits this new short rail
+        -- Using any other rail will cause it to hang over the barrel
+        -- Specifically targetting the Tanith barrel as well because depending on how you made the other barrels fit onto the Tanith receiver, this problem may not apply (if you add a forwards mounting point on the barrel, for example)
         {attachment_slot = "rail",
             requirements = {
                 receiver = {
@@ -178,6 +181,8 @@ local fixes = {
                 },
             },
         },
+        -- Making an exception for the Tanith receiver
+        -- On that attachment, mesh 5 removes the whole middle part
         {attachment_slot = "receiver",
             requirements = {
                 receiver = {
