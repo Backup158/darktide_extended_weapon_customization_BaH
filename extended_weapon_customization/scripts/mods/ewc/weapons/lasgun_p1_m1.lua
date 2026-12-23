@@ -165,32 +165,5 @@ return {
         },
         magazine = magazine_lasgun_infantry,
         barrel = table_merge_recursive_n(nil, barrel_lasgun_infantry, barrel_common),
-    },
-    fixes = {
-        -- Tanith receiver has a shorter rail attach area, so the default rail causes it to extend above the barrel
-        -- @Backup158: I'm being extra specific here since plugin barrels/sights may have their own solutions. If not, just copy this.
-        {attachment_slot = "rail",
-            requirements = {
-                receiver = {
-                    has = "lasgun_rifle_receiver_07"
-                },
-                barrel = {
-                    has = "lasgun_rifle_barrel_13"
-                },
-                sight = {
-                    has = reflex_sights.."|"..scopes
-                },
-                rail = {
-                    has = "lasgun_rifle_rail_01"
-                },
-            },
-            fix = {
-                offset = {
-                    position = vector3_box(0, -0.014, 0),
-                    rotation = vector3_box(0, 0, 0),
-                    scale = vector3_box(1, 0.415, 1),
-                },
-            },
-        },
     }
 }
