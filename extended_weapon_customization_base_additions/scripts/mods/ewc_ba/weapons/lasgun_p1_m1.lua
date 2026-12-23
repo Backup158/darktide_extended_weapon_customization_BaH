@@ -161,7 +161,7 @@ local fixes = {
                     has = "lasgun_rifle_barrel_13"
                 },
                 sight = {
-                    has = reflex_sights
+                    has = reflex_sights.."|"..scopes
                 },
                 rail = {
                     has = "lasgun_rifle_rail_01"
