@@ -107,10 +107,17 @@ local fixes = {
                 },
             },
         },
+        -- Exception for the Tanith gear. See below for details.
         {attachment_slot = "rail",
             requirements = {
                 sight = {
                     has = scopes,
+                },
+                receiver = {
+                    missing = "lasgun_rifle_receiver_07"
+                },
+                barrel = {
+                    missing = "lasgun_rifle_barrel_13"
                 },
             },
             fix = {
