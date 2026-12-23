@@ -6,9 +6,7 @@
     "source": "https://github.com/grasmann/darktide-mods",
     "description": "Provides extended weapon configuration and options.",
     "dependencies": {
-        "required": [
-            ["master_item_community_patch"]
-        ],
+        "required": ["master_item_community_patch"],
         "self_after": ["master_item_community_patch"],
         "self_before": ["GoToMastery", "visible_equipment", "enhanced_character_selection", "transonic_stance_colors"]
     },

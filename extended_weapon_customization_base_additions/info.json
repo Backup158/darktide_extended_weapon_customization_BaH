@@ -6,11 +6,8 @@
     "source": "https://github.com/grasmann/darktide-mods",
     "description": "Basic custom additions for extended weapon customization.",
     "dependencies": {
-        "required": [
-            ["extended_weapon_customization"]
-        ],
-        "self_after": [],
-        "self_before": []
+        "required": ["extended_weapon_customization"],
+        "self_after": ["extended_weapon_customization"]
     },
     "localization": {
         "de": {

@@ -1,10 +1,14 @@
 {
     "name": "Visible Equipment",
     "author": "grasmann",
-    "version": "1.32_discord_4",
+    "version": "1.32_discord_5",
     "homepage": "https://www.nexusmods.com/warhammer40kdarktide/mods/852",
     "source": "https://github.com/grasmann/darktide-mods",
     "description": "Shows unwielded equipment on the character.",
+    "dependencies": {
+        "self_after": ["master_item_community_patch", "extended_weapon_customization", "extended_weapon_customization_base_additions"],
+        "self_before": ["GoToMastery"]
+    },
     "localization": {
         "de": {
             "name": "Sichtbare Ausrüstung",

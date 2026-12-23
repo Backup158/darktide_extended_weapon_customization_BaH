@@ -7,17 +7,5 @@ return {
 			mod_localization = "extended_weapon_customization/scripts/mods/ewc/ewc_localization",
 		})
 	end,
-	load_before = {
-        "GoToMastery",
-		"visible_equipment",
-		"transonic_stance_colors",
-		"enhanced_character_selection",
-    },
-	require = {
-		"master_item_community_patch",
-	},
-	load_after = {
-		"master_item_community_patch",
-	},
 	packages = {},
 }
