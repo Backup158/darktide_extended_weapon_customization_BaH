@@ -1,16 +1,16 @@
 {
     "name": "Extended Weapon Customization",
     "author": "grasmann",
-    "version": "3.08_discord_14",
+    "version": "3.08_discord_15",
     "homepage": "https://www.nexusmods.com/warhammer40kdarktide/mods/277",
     "source": "https://github.com/grasmann/darktide-mods",
     "description": "Provides extended weapon configuration and options.",
-    "order": {
-        "require": [
+    "dependencies": {
+        "required": [
             ["master_item_community_patch"]
         ],
-        "load_after": ["master_item_community_patch"],
-        "load_before": ["GoToMastery", "visible_equipment", "enhanced_character_selection", "transonic_stance_colors"]
+        "self_after": ["master_item_community_patch"],
+        "self_before": ["GoToMastery", "visible_equipment", "enhanced_character_selection", "transonic_stance_colors"]
     },
     "localization": {
         "de": {
